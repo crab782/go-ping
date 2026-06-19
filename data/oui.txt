@@ -1,0 +1,2353 @@
+# OUI Database - MAC Address Vendor Lookup
+# Format: AA:BB:CC<TAB>Vendor Name
+# Lines starting with # are comments
+
+# Apple Inc.
+00:1B:63	Apple Inc.
+00:1C:B3	Apple Inc.
+00:1E:C2	Apple Inc.
+00:1F:5B	Apple Inc.
+00:21:E9	Apple Inc.
+00:23:12	Apple Inc.
+00:23:32	Apple Inc.
+00:23:6C	Apple Inc.
+00:23:DF	Apple Inc.
+00:25:00	Apple Inc.
+00:26:08	Apple Inc.
+00:26:4A	Apple Inc.
+00:26:B0	Apple Inc.
+00:26:B1	Apple Inc.
+00:26:BB	Apple Inc.
+A4:83:E7	Apple Inc.
+B8:17:C2	Apple Inc.
+B8:FF:61	Apple Inc.
+BC:52:B7	Apple Inc.
+C8:2A:14	Apple Inc.
+D0:25:98	Apple Inc.
+F0:B4:79	Apple Inc.
+
+# Samsung Electronics
+00:12:47	Samsung Electronics Co.,Ltd.
+00:15:99	Samsung Electronics Co.,Ltd.
+00:16:32	Samsung Electronics Co.,Ltd.
+00:16:6B	Samsung Electronics Co.,Ltd.
+00:17:C9	Samsung Electronics Co.,Ltd.
+00:18:AF	Samsung Electronics Co.,Ltd.
+00:1A:8A	Samsung Electronics Co.,Ltd.
+00:1D:25	Samsung Electronics Co.,Ltd.
+00:1E:7D	Samsung Electronics Co.,Ltd.
+00:21:4C	Samsung Electronics Co.,Ltd.
+00:23:39	Samsung Electronics Co.,Ltd.
+00:24:54	Samsung Electronics Co.,Ltd.
+00:26:37	Samsung Electronics Co.,Ltd.
+3C:75:4A	Samsung Electronics Co.,Ltd.
+54:FA:96	Samsung Electronics Co.,Ltd.
+88:27:19	Samsung Electronics Co.,Ltd.
+BC:44:86	Samsung Electronics Co.,Ltd.
+DC:71:44	Samsung Electronics Co.,Ltd.
+
+# Intel Corporation
+00:0C:F1	Intel Corporate
+00:0E:35	Intel Corporate
+00:0F:3D	Intel Corporate
+00:11:11	Intel Corporate
+00:12:F0	Intel Corporate
+00:13:02	Intel Corporate
+00:13:20	Intel Corporate
+00:13:E8	Intel Corporate
+00:13:EF	Intel Corporate
+00:14:BF	Intel Corporate
+00:15:00	Intel Corporate
+00:15:C3	Intel Corporate
+00:15:F2	Intel Corporate
+00:16:76	Intel Corporate
+00:18:4D	Intel Corporate
+00:19:D2	Intel Corporate
+00:1E:C9	Intel Corporate
+00:21:5D	Intel Corporate
+00:22:68	Intel Corporate
+00:22:FB	Intel Corporate
+00:24:D6	Intel Corporate
+00:27:0E	Intel Corporate
+34:02:86	Intel Corporate
+54:EE:75	Intel Corporate
+64:D4:BD	Intel Corporate
+94:65:9C	Intel Corporate
+A8:60:B6	Intel Corporate
+B8:08:CF	Intel Corporate
+DC:A9:04	Intel Corporate
+F0:18:98	Intel Corporate
+
+# TP-LINK TECHNOLOGIES CO.,LTD.
+00:14:78	TP-LINK TECHNOLOGIES CO.,LTD.
+00:1D:0F	TP-LINK TECHNOLOGIES CO.,LTD.
+00:22:6B	TP-LINK TECHNOLOGIES CO.,LTD.
+00:23:CD	TP-LINK TECHNOLOGIES CO.,LTD.
+00:25:86	TP-LINK TECHNOLOGIES CO.,LTD.
+00:26:2D	TP-LINK TECHNOLOGIES CO.,LTD.
+00:27:19	TP-LINK TECHNOLOGIES CO.,LTD.
+14:CC:20	TP-LINK TECHNOLOGIES CO.,LTD.
+24:0A:64	TP-LINK TECHNOLOGIES CO.,LTD.
+34:60:F3	TP-LINK TECHNOLOGIES CO.,LTD.
+3C:46:D8	TP-LINK TECHNOLOGIES CO.,LTD.
+50:C7:BF	TP-LINK TECHNOLOGIES CO.,LTD.
+60:E3:27	TP-LINK TECHNOLOGIES CO.,LTD.
+74:D4:35	TP-LINK TECHNOLOGIES CO.,LTD.
+74:EA:3A	TP-LINK TECHNOLOGIES CO.,LTD.
+88:25:93	TP-LINK TECHNOLOGIES CO.,LTD.
+9C:D3:6D	TP-LINK TECHNOLOGIES CO.,LTD.
+B0:95:75	TP-LINK TECHNOLOGIES CO.,LTD.
+C4:6E:1F	TP-LINK TECHNOLOGIES CO.,LTD.
+D4:6E:0E	TP-LINK TECHNOLOGIES CO.,LTD.
+EC:22:80	TP-LINK TECHNOLOGIES CO.,LTD.
+F4:F5:D8	TP-LINK TECHNOLOGIES CO.,LTD.
+
+# Xiaomi Communications Co.,LTD
+00:9E:C8	Xiaomi Communications Co.,LTD
+64:09:80	Xiaomi Communications Co.,LTD
+64:B4:73	Xiaomi Communications Co.,LTD
+64:CC:2E	Xiaomi Communications Co.,LTD
+74:81:BD	Xiaomi Communications Co.,LTD
+84:D6:D0	Xiaomi Communications Co.,LTD
+8C:BE:BE	Xiaomi Communications Co.,LTD
+98:FA:9B	Xiaomi Communications Co.,LTD
+A8:6C:AB	Xiaomi Communications Co.,LTD
+AC:38:70	Xiaomi Communications Co.,LTD
+B0:E2:35	Xiaomi Communications Co.,LTD
+C4:0B:73	Xiaomi Communications Co.,LTD
+D4:97:0B	Xiaomi Communications Co.,LTD
+F0:B4:29	Xiaomi Communications Co.,LTD
+F4:8B:32	Xiaomi Communications Co.,LTD
+F8:A4:5F	Xiaomi Communications Co.,LTD
+
+# HUAWEI TECHNOLOGIES CO.,LTD
+00:18:82	HUAWEI TECHNOLOGIES CO.,LTD
+00:1E:10	HUAWEI TECHNOLOGIES CO.,LTD
+00:1E:C6	HUAWEI TECHNOLOGIES CO.,LTD
+00:22:A1	HUAWEI TECHNOLOGIES CO.,LTD
+00:22:F1	HUAWEI TECHNOLOGIES CO.,LTD
+00:23:89	HUAWEI TECHNOLOGIES CO.,LTD
+00:25:9E	HUAWEI TECHNOLOGIES CO.,LTD
+00:26:5A	HUAWEI TECHNOLOGIES CO.,LTD
+00:27:98	HUAWEI TECHNOLOGIES CO.,LTD
+08:63:61	HUAWEI TECHNOLOGIES CO.,LTD
+0C:70:4A	HUAWEI TECHNOLOGIES CO.,LTD
+14:B9:68	HUAWEI TECHNOLOGIES CO.,LTD
+24:4C:0F	HUAWEI TECHNOLOGIES CO.,LTD
+34:68:95	HUAWEI TECHNOLOGIES CO.,LTD
+40:4D:8A	HUAWEI TECHNOLOGIES CO.,LTD
+4C:1F:CC	HUAWEI TECHNOLOGIES CO.,LTD
+50:9F:27	HUAWEI TECHNOLOGIES CO.,LTD
+54:89:98	HUAWEI TECHNOLOGIES CO.,LTD
+60:DE:44	HUAWEI TECHNOLOGIES CO.,LTD
+70:7B:E8	HUAWEI TECHNOLOGIES CO.,LTD
+74:88:21	HUAWEI TECHNOLOGIES CO.,LTD
+80:FB:06	HUAWEI TECHNOLOGIES CO.,LTD
+88:C2:55	HUAWEI TECHNOLOGIES CO.,LTD
+8C:07:8E	HUAWEI TECHNOLOGIES CO.,LTD
+90:A4:60	HUAWEI TECHNOLOGIES CO.,LTD
+9C:28:EF	HUAWEI TECHNOLOGIES CO.,LTD
+A4:99:47	HUAWEI TECHNOLOGIES CO.,LTD
+AC:60:EB	HUAWEI TECHNOLOGIES CO.,LTD
+B0:1F:81	HUAWEI TECHNOLOGIES CO.,LTD
+BC:25:E9	HUAWEI TECHNOLOGIES CO.,LTD
+CC:08:E0	HUAWEI TECHNOLOGIES CO.,LTD
+D4:6E:DA	HUAWEI TECHNOLOGIES CO.,LTD
+DC:3E:51	HUAWEI TECHNOLOGIES CO.,LTD
+E8:08:8B	HUAWEI TECHNOLOGIES CO.,LTD
+F4:8D:32	HUAWEI TECHNOLOGIES CO.,LTD
+
+# Dell Inc.
+00:08:A0	Dell Inc.
+00:0C:99	Dell Inc.
+00:0F:1F	Dell Inc.
+00:11:43	Dell Inc.
+00:12:3F	Dell Inc.
+00:13:72	Dell Inc.
+00:14:22	Dell Inc.
+00:15:C5	Dell Inc.
+00:18:87	Dell Inc.
+00:19:B9	Dell Inc.
+00:1A:A0	Dell Inc.
+00:1D:09	Dell Inc.
+00:1E:4F	Dell Inc.
+00:21:70	Dell Inc.
+00:21:9B	Dell Inc.
+00:22:19	Dell Inc.
+00:23:AE	Dell Inc.
+00:24:E8	Dell Inc.
+00:25:64	Dell Inc.
+00:26:B9	Dell Inc.
+14:FE:B5	Dell Inc.
+24:B6:FD	Dell Inc.
+34:17:EB	Dell Inc.
+4C:76:25	Dell Inc.
+54:BF:64	Dell Inc.
+64:EB:8C	Dell Inc.
+74:86:7A	Dell Inc.
+84:7B:EB	Dell Inc.
+94:57:A5	Dell Inc.
+A4:BA:DB	Dell Inc.
+B8:AC:6F	Dell Inc.
+BC:76:4E	Dell Inc.
+C8:1F:66	Dell Inc.
+D4:BE:D9	Dell Inc.
+EC:F4:BB	Dell Inc.
+F4:8C:50	Dell Inc.
+
+# Lenovo
+00:09:2D	Lenovo
+00:14:38	Lenovo
+00:15:58	Lenovo Group Limited
+00:18:9A	Lenovo
+00:1D:D8	Lenovo
+00:21:86	Lenovo
+00:22:69	Lenovo
+00:24:7E	Lenovo
+00:24:8C	Lenovo
+00:26:2D	Lenovo
+00:27:13	Lenovo
+20:7C:8F	Lenovo
+34:07:FB	Lenovo
+40:B0:FA	Lenovo
+50:7B:9D	Lenovo
+54:9A:11	Lenovo
+64:5D:D7	Lenovo
+70:72:0D	Lenovo
+78:E4:00	Lenovo
+84:A6:C8	Lenovo
+98:FA:6B	Lenovo
+A4:4E:31	Lenovo
+B8:88:E3	Lenovo
+BC:EC:23	Lenovo
+C8:94:C2	Lenovo
+D8:FC:93	Lenovo
+E8:39:35	Lenovo
+F4:50:EB	Lenovo
+
+# Google LLC
+00:1A:11	Google LLC
+04:77:14	Google LLC
+08:00:69	Google LLC
+20:68:9D	Google LLC
+24:4B:81	Google LLC
+2C:F0:5D	Google LLC
+34:4B:50	Google LLC
+3C:5A:B4	Google LLC
+48:44:F7	Google LLC
+5C:16:C7	Google LLC
+64:55:63	Google LLC
+70:B3:D5	Google LLC
+74:56:81	Google LLC
+7C:B2:7D	Google LLC
+84:8E:0F	Google LLC
+88:98:21	Google LLC
+94:EB:2C	Google LLC
+9C:68:5B	Google LLC
+AC:87:A3	Google LLC
+B4:31:B8	Google LLC
+B8:F6:B1	Google LLC
+BC:77:37	Google LLC
+C4:9F:27	Google LLC
+C8:DD:99	Google LLC
+D0:49:19	Google LLC
+D8:FC:93	Google LLC
+DC:EF:09	Google LLC
+E0:AF:4D	Google LLC
+E8:6C:DA	Google LLC
+F4:7F:35	Google LLC
+F8:8F:CA	Google LLC
+
+# Amazon Technologies Inc.
+00:0C:29	Amazon Technologies Inc.
+00:16:3E	Amazon Technologies Inc.
+00:50:56	Amazon Technologies Inc.
+44:A7:CF	Amazon Technologies Inc.
+54:D0:ED	Amazon Technologies Inc.
+74:AC:B9	Amazon Technologies Inc.
+84:9D:18	Amazon Technologies Inc.
+9C:69:B4	Amazon Technologies Inc.
+A8:44:B1	Amazon Technologies Inc.
+AC:63:BE	Amazon Technologies Inc.
+B4:29:3D	Amazon Technologies Inc.
+BC:90:58	Amazon Technologies Inc.
+DC:9F:DB	Amazon Technologies Inc.
+F2:3C:98	Amazon Technologies Inc.
+F4:0F:24	Amazon Technologies Inc.
+F8:9F:B7	Amazon Technologies Inc.
+
+# Cisco Systems, Inc.
+00:00:0C	Cisco Systems, Inc.
+00:01:42	Cisco Systems, Inc.
+00:01:63	Cisco Systems, Inc.
+00:01:64	Cisco Systems, Inc.
+00:01:96	Cisco Systems, Inc.
+00:01:97	Cisco Systems, Inc.
+00:01:C7	Cisco Systems, Inc.
+00:01:C9	Cisco Systems, Inc.
+00:02:16	Cisco Systems, Inc.
+00:02:17	Cisco Systems, Inc.
+00:02:18	Cisco Systems, Inc.
+00:02:3F	Cisco Systems, Inc.
+00:02:4A	Cisco Systems, Inc.
+00:02:B9	Cisco Systems, Inc.
+00:03:6B	Cisco Systems, Inc.
+00:03:A3	Cisco Systems, Inc.
+00:03:E2	Cisco Systems, Inc.
+00:03:E3	Cisco Systems, Inc.
+00:04:4D	Cisco Systems, Inc.
+00:04:4E	Cisco Systems, Inc.
+00:04:4F	Cisco Systems, Inc.
+00:04:50	Cisco Systems, Inc.
+00:04:51	Cisco Systems, Inc.
+00:04:52	Cisco Systems, Inc.
+00:04:6D	Cisco Systems, Inc.
+00:04:9A	Cisco Systems, Inc.
+00:04:C1	Cisco Systems, Inc.
+00:05:00	Cisco Systems, Inc.
+00:05:5D	Cisco Systems, Inc.
+00:05:5E	Cisco Systems, Inc.
+00:05:5F	Cisco Systems, Inc.
+00:05:60	Cisco Systems, Inc.
+00:05:61	Cisco Systems, Inc.
+00:06:29	Cisco Systems, Inc.
+00:06:5B	Cisco Systems, Inc.
+00:06:D6	Cisco Systems, Inc.
+00:06:F6	Cisco Systems, Inc.
+00:07:0B	Cisco Systems, Inc.
+00:07:0E	Cisco Systems, Inc.
+00:07:4F	Cisco Systems, Inc.
+00:07:7D	Cisco Systems, Inc.
+00:07:84	Cisco Systems, Inc.
+00:07:EC	Cisco Systems, Inc.
+00:08:20	Cisco Systems, Inc.
+00:08:21	Cisco Systems, Inc.
+00:08:22	Cisco Systems, Inc.
+00:08:23	Cisco Systems, Inc.
+00:08:24	Cisco Systems, Inc.
+00:08:25	Cisco Systems, Inc.
+00:08:26	Cisco Systems, Inc.
+00:08:27	Cisco Systems, Inc.
+00:08:28	Cisco Systems, Inc.
+00:08:29	Cisco Systems, Inc.
+00:08:2A	Cisco Systems, Inc.
+00:08:2B	Cisco Systems, Inc.
+00:08:2C	Cisco Systems, Inc.
+00:08:2D	Cisco Systems, Inc.
+00:08:2E	Cisco Systems, Inc.
+00:08:2F	Cisco Systems, Inc.
+00:08:30	Cisco Systems, Inc.
+00:08:31	Cisco Systems, Inc.
+00:08:32	Cisco Systems, Inc.
+00:08:33	Cisco Systems, Inc.
+00:08:34	Cisco Systems, Inc.
+00:08:35	Cisco Systems, Inc.
+00:08:36	Cisco Systems, Inc.
+00:08:37	Cisco Systems, Inc.
+00:08:38	Cisco Systems, Inc.
+00:08:39	Cisco Systems, Inc.
+00:08:3A	Cisco Systems, Inc.
+00:08:3B	Cisco Systems, Inc.
+00:08:3C	Cisco Systems, Inc.
+00:08:3D	Cisco Systems, Inc.
+00:08:3E	Cisco Systems, Inc.
+00:08:3F	Cisco Systems, Inc.
+00:08:A2	Cisco Systems, Inc.
+00:09:11	Cisco Systems, Inc.
+00:09:12	Cisco Systems, Inc.
+00:09:13	Cisco Systems, Inc.
+00:09:14	Cisco Systems, Inc.
+00:09:15	Cisco Systems, Inc.
+00:09:16	Cisco Systems, Inc.
+00:09:17	Cisco Systems, Inc.
+00:09:18	Cisco Systems, Inc.
+00:09:19	Cisco Systems, Inc.
+00:09:1A	Cisco Systems, Inc.
+00:09:1B	Cisco Systems, Inc.
+00:09:1C	Cisco Systems, Inc.
+00:09:1D	Cisco Systems, Inc.
+00:09:1E	Cisco Systems, Inc.
+00:09:1F	Cisco Systems, Inc.
+00:09:20	Cisco Systems, Inc.
+00:09:21	Cisco Systems, Inc.
+00:09:22	Cisco Systems, Inc.
+00:09:23	Cisco Systems, Inc.
+00:09:24	Cisco Systems, Inc.
+00:09:25	Cisco Systems, Inc.
+00:09:26	Cisco Systems, Inc.
+00:09:27	Cisco Systems, Inc.
+00:09:28	Cisco Systems, Inc.
+00:09:29	Cisco Systems, Inc.
+00:09:2A	Cisco Systems, Inc.
+00:09:2B	Cisco Systems, Inc.
+00:09:2C	Cisco Systems, Inc.
+00:09:2E	Cisco Systems, Inc.
+00:09:2F	Cisco Systems, Inc.
+00:09:30	Cisco Systems, Inc.
+00:09:31	Cisco Systems, Inc.
+00:09:32	Cisco Systems, Inc.
+00:09:33	Cisco Systems, Inc.
+00:09:34	Cisco Systems, Inc.
+00:09:35	Cisco Systems, Inc.
+00:09:36	Cisco Systems, Inc.
+00:09:37	Cisco Systems, Inc.
+00:09:38	Cisco Systems, Inc.
+00:09:39	Cisco Systems, Inc.
+00:09:3A	Cisco Systems, Inc.
+00:09:3B	Cisco Systems, Inc.
+00:09:3C	Cisco Systems, Inc.
+00:09:3D	Cisco Systems, Inc.
+00:09:3E	Cisco Systems, Inc.
+00:09:3F	Cisco Systems, Inc.
+00:09:40	Cisco Systems, Inc.
+00:09:41	Cisco Systems, Inc.
+00:09:42	Cisco Systems, Inc.
+00:09:43	Cisco Systems, Inc.
+00:09:44	Cisco Systems, Inc.
+00:09:45	Cisco Systems, Inc.
+00:09:46	Cisco Systems, Inc.
+00:09:47	Cisco Systems, Inc.
+00:09:48	Cisco Systems, Inc.
+00:09:49	Cisco Systems, Inc.
+00:09:4A	Cisco Systems, Inc.
+00:09:4B	Cisco Systems, Inc.
+00:09:4C	Cisco Systems, Inc.
+00:09:4D	Cisco Systems, Inc.
+00:09:4E	Cisco Systems, Inc.
+00:09:4F	Cisco Systems, Inc.
+00:09:50	Cisco Systems, Inc.
+00:09:51	Cisco Systems, Inc.
+00:09:52	Cisco Systems, Inc.
+00:09:53	Cisco Systems, Inc.
+00:09:54	Cisco Systems, Inc.
+00:09:55	Cisco Systems, Inc.
+00:09:56	Cisco Systems, Inc.
+00:09:57	Cisco Systems, Inc.
+00:09:58	Cisco Systems, Inc.
+00:09:59	Cisco Systems, Inc.
+00:09:5A	Cisco Systems, Inc.
+00:09:5B	Cisco Systems, Inc.
+00:09:5C	Cisco Systems, Inc.
+00:09:5D	Cisco Systems, Inc.
+00:09:5E	Cisco Systems, Inc.
+00:09:5F	Cisco Systems, Inc.
+00:09:60	Cisco Systems, Inc.
+00:09:61	Cisco Systems, Inc.
+00:09:62	Cisco Systems, Inc.
+00:09:63	Cisco Systems, Inc.
+00:09:64	Cisco Systems, Inc.
+00:09:65	Cisco Systems, Inc.
+00:09:66	Cisco Systems, Inc.
+00:09:67	Cisco Systems, Inc.
+00:09:68	Cisco Systems, Inc.
+00:09:69	Cisco Systems, Inc.
+00:09:6A	Cisco Systems, Inc.
+00:09:6B	Cisco Systems, Inc.
+00:09:6C	Cisco Systems, Inc.
+00:09:6D	Cisco Systems, Inc.
+00:09:6E	Cisco Systems, Inc.
+00:09:6F	Cisco Systems, Inc.
+00:09:70	Cisco Systems, Inc.
+00:09:71	Cisco Systems, Inc.
+00:09:72	Cisco Systems, Inc.
+00:09:73	Cisco Systems, Inc.
+00:09:74	Cisco Systems, Inc.
+00:09:75	Cisco Systems, Inc.
+00:09:76	Cisco Systems, Inc.
+00:09:77	Cisco Systems, Inc.
+00:09:78	Cisco Systems, Inc.
+00:09:79	Cisco Systems, Inc.
+00:09:7A	Cisco Systems, Inc.
+00:09:7B	Cisco Systems, Inc.
+00:09:7C	Cisco Systems, Inc.
+00:09:7D	Cisco Systems, Inc.
+00:09:7E	Cisco Systems, Inc.
+00:09:7F	Cisco Systems, Inc.
+00:09:80	Cisco Systems, Inc.
+00:09:81	Cisco Systems, Inc.
+00:09:82	Cisco Systems, Inc.
+00:09:83	Cisco Systems, Inc.
+00:09:84	Cisco Systems, Inc.
+00:09:85	Cisco Systems, Inc.
+00:09:86	Cisco Systems, Inc.
+00:09:87	Cisco Systems, Inc.
+00:09:88	Cisco Systems, Inc.
+00:09:89	Cisco Systems, Inc.
+00:09:8A	Cisco Systems, Inc.
+00:09:8B	Cisco Systems, Inc.
+00:09:8C	Cisco Systems, Inc.
+00:09:8D	Cisco Systems, Inc.
+00:09:8E	Cisco Systems, Inc.
+00:09:8F	Cisco Systems, Inc.
+00:09:90	Cisco Systems, Inc.
+00:09:91	Cisco Systems, Inc.
+00:09:92	Cisco Systems, Inc.
+00:09:93	Cisco Systems, Inc.
+00:09:94	Cisco Systems, Inc.
+00:09:95	Cisco Systems, Inc.
+00:09:96	Cisco Systems, Inc.
+00:09:97	Cisco Systems, Inc.
+00:09:98	Cisco Systems, Inc.
+00:09:99	Cisco Systems, Inc.
+00:09:9A	Cisco Systems, Inc.
+00:09:9B	Cisco Systems, Inc.
+00:09:9C	Cisco Systems, Inc.
+00:09:9D	Cisco Systems, Inc.
+00:09:9E	Cisco Systems, Inc.
+00:09:9F	Cisco Systems, Inc.
+00:09:A0	Cisco Systems, Inc.
+00:09:A1	Cisco Systems, Inc.
+00:09:A2	Cisco Systems, Inc.
+00:09:A3	Cisco Systems, Inc.
+00:09:A4	Cisco Systems, Inc.
+00:09:A5	Cisco Systems, Inc.
+00:09:A6	Cisco Systems, Inc.
+00:09:A7	Cisco Systems, Inc.
+00:09:A8	Cisco Systems, Inc.
+00:09:A9	Cisco Systems, Inc.
+00:09:AA	Cisco Systems, Inc.
+00:09:AB	Cisco Systems, Inc.
+00:09:AC	Cisco Systems, Inc.
+00:09:AD	Cisco Systems, Inc.
+00:09:AE	Cisco Systems, Inc.
+00:09:AF	Cisco Systems, Inc.
+00:09:B0	Cisco Systems, Inc.
+00:09:B1	Cisco Systems, Inc.
+00:09:B2	Cisco Systems, Inc.
+00:09:B3	Cisco Systems, Inc.
+00:09:B4	Cisco Systems, Inc.
+00:09:B5	Cisco Systems, Inc.
+00:09:B6	Cisco Systems, Inc.
+00:09:B7	Cisco Systems, Inc.
+00:09:B8	Cisco Systems, Inc.
+00:09:B9	Cisco Systems, Inc.
+00:09:BA	Cisco Systems, Inc.
+00:09:BB	Cisco Systems, Inc.
+00:09:BC	Cisco Systems, Inc.
+00:09:BD	Cisco Systems, Inc.
+00:09:BE	Cisco Systems, Inc.
+00:09:BF	Cisco Systems, Inc.
+00:09:C0	Cisco Systems, Inc.
+00:09:C1	Cisco Systems, Inc.
+00:09:C2	Cisco Systems, Inc.
+00:09:C3	Cisco Systems, Inc.
+00:09:C4	Cisco Systems, Inc.
+00:09:C5	Cisco Systems, Inc.
+00:09:C6	Cisco Systems, Inc.
+00:09:C7	Cisco Systems, Inc.
+00:09:C8	Cisco Systems, Inc.
+00:09:C9	Cisco Systems, Inc.
+00:09:CA	Cisco Systems, Inc.
+00:09:CB	Cisco Systems, Inc.
+00:09:CC	Cisco Systems, Inc.
+00:09:CD	Cisco Systems, Inc.
+00:09:CE	Cisco Systems, Inc.
+00:09:CF	Cisco Systems, Inc.
+00:09:D0	Cisco Systems, Inc.
+00:09:D1	Cisco Systems, Inc.
+00:09:D2	Cisco Systems, Inc.
+00:09:D3	Cisco Systems, Inc.
+00:09:D4	Cisco Systems, Inc.
+00:09:D5	Cisco Systems, Inc.
+00:09:D6	Cisco Systems, Inc.
+00:09:D7	Cisco Systems, Inc.
+00:09:D8	Cisco Systems, Inc.
+00:09:D9	Cisco Systems, Inc.
+00:09:DA	Cisco Systems, Inc.
+00:09:DB	Cisco Systems, Inc.
+00:09:DC	Cisco Systems, Inc.
+00:09:DD	Cisco Systems, Inc.
+00:09:DE	Cisco Systems, Inc.
+00:09:DF	Cisco Systems, Inc.
+00:09:E0	Cisco Systems, Inc.
+00:09:E1	Cisco Systems, Inc.
+00:09:E2	Cisco Systems, Inc.
+00:09:E3	Cisco Systems, Inc.
+00:09:E4	Cisco Systems, Inc.
+00:09:E5	Cisco Systems, Inc.
+00:09:E6	Cisco Systems, Inc.
+00:09:E7	Cisco Systems, Inc.
+00:09:E8	Cisco Systems, Inc.
+00:09:E9	Cisco Systems, Inc.
+00:09:EA	Cisco Systems, Inc.
+00:09:EB	Cisco Systems, Inc.
+00:09:EC	Cisco Systems, Inc.
+00:09:ED	Cisco Systems, Inc.
+00:09:EE	Cisco Systems, Inc.
+00:09:EF	Cisco Systems, Inc.
+00:09:F0	Cisco Systems, Inc.
+00:09:F1	Cisco Systems, Inc.
+00:09:F2	Cisco Systems, Inc.
+00:09:F3	Cisco Systems, Inc.
+00:09:F4	Cisco Systems, Inc.
+00:09:F5	Cisco Systems, Inc.
+00:09:F6	Cisco Systems, Inc.
+00:09:F7	Cisco Systems, Inc.
+00:09:F8	Cisco Systems, Inc.
+00:09:F9	Cisco Systems, Inc.
+00:09:FA	Cisco Systems, Inc.
+00:09:FB	Cisco Systems, Inc.
+00:09:FC	Cisco Systems, Inc.
+00:09:FD	Cisco Systems, Inc.
+00:09:FE	Cisco Systems, Inc.
+00:09:FF	Cisco Systems, Inc.
+00:0A:00	Cisco Systems, Inc.
+00:0A:01	Cisco Systems, Inc.
+00:0A:02	Cisco Systems, Inc.
+00:0A:03	Cisco Systems, Inc.
+00:0A:04	Cisco Systems, Inc.
+00:0A:05	Cisco Systems, Inc.
+00:0A:06	Cisco Systems, Inc.
+00:0A:07	Cisco Systems, Inc.
+00:0A:08	Cisco Systems, Inc.
+00:0A:09	Cisco Systems, Inc.
+00:0A:0A	Cisco Systems, Inc.
+00:0A:0B	Cisco Systems, Inc.
+00:0A:0C	Cisco Systems, Inc.
+00:0A:0D	Cisco Systems, Inc.
+00:0A:0E	Cisco Systems, Inc.
+00:0A:0F	Cisco Systems, Inc.
+00:0A:10	Cisco Systems, Inc.
+00:0A:11	Cisco Systems, Inc.
+00:0A:12	Cisco Systems, Inc.
+00:0A:13	Cisco Systems, Inc.
+00:0A:14	Cisco Systems, Inc.
+00:0A:15	Cisco Systems, Inc.
+00:0A:16	Cisco Systems, Inc.
+00:0A:17	Cisco Systems, Inc.
+00:0A:18	Cisco Systems, Inc.
+00:0A:19	Cisco Systems, Inc.
+00:0A:1A	Cisco Systems, Inc.
+00:0A:1B	Cisco Systems, Inc.
+00:0A:1C	Cisco Systems, Inc.
+00:0A:1D	Cisco Systems, Inc.
+00:0A:1E	Cisco Systems, Inc.
+00:0A:1F	Cisco Systems, Inc.
+00:0A:20	Cisco Systems, Inc.
+00:0A:21	Cisco Systems, Inc.
+00:0A:22	Cisco Systems, Inc.
+00:0A:23	Cisco Systems, Inc.
+00:0A:24	Cisco Systems, Inc.
+00:0A:25	Cisco Systems, Inc.
+00:0A:26	Cisco Systems, Inc.
+00:0A:27	Cisco Systems, Inc.
+00:0A:28	Cisco Systems, Inc.
+00:0A:29	Cisco Systems, Inc.
+00:0A:2A	Cisco Systems, Inc.
+00:0A:2B	Cisco Systems, Inc.
+00:0A:2C	Cisco Systems, Inc.
+00:0A:2D	Cisco Systems, Inc.
+00:0A:2E	Cisco Systems, Inc.
+00:0A:2F	Cisco Systems, Inc.
+00:0A:30	Cisco Systems, Inc.
+00:0A:31	Cisco Systems, Inc.
+00:0A:32	Cisco Systems, Inc.
+00:0A:33	Cisco Systems, Inc.
+00:0A:34	Cisco Systems, Inc.
+00:0A:35	Cisco Systems, Inc.
+00:0A:36	Cisco Systems, Inc.
+00:0A:37	Cisco Systems, Inc.
+00:0A:38	Cisco Systems, Inc.
+00:0A:39	Cisco Systems, Inc.
+00:0A:3A	Cisco Systems, Inc.
+00:0A:3B	Cisco Systems, Inc.
+00:0A:3C	Cisco Systems, Inc.
+00:0A:3D	Cisco Systems, Inc.
+00:0A:3E	Cisco Systems, Inc.
+00:0A:3F	Cisco Systems, Inc.
+00:0A:40	Cisco Systems, Inc.
+00:0A:41	Cisco Systems, Inc.
+00:0A:42	Cisco Systems, Inc.
+00:0A:43	Cisco Systems, Inc.
+00:0A:44	Cisco Systems, Inc.
+00:0A:45	Cisco Systems, Inc.
+00:0A:46	Cisco Systems, Inc.
+00:0A:47	Cisco Systems, Inc.
+00:0A:48	Cisco Systems, Inc.
+00:0A:49	Cisco Systems, Inc.
+00:0A:4A	Cisco Systems, Inc.
+00:0A:4B	Cisco Systems, Inc.
+00:0A:4C	Cisco Systems, Inc.
+00:0A:4D	Cisco Systems, Inc.
+00:0A:4E	Cisco Systems, Inc.
+00:0A:4F	Cisco Systems, Inc.
+00:0A:50	Cisco Systems, Inc.
+00:0A:51	Cisco Systems, Inc.
+00:0A:52	Cisco Systems, Inc.
+00:0A:53	Cisco Systems, Inc.
+00:0A:54	Cisco Systems, Inc.
+00:0A:55	Cisco Systems, Inc.
+00:0A:56	Cisco Systems, Inc.
+00:0A:57	Cisco Systems, Inc.
+00:0A:58	Cisco Systems, Inc.
+00:0A:59	Cisco Systems, Inc.
+00:0A:5A	Cisco Systems, Inc.
+00:0A:5B	Cisco Systems, Inc.
+00:0A:5C	Cisco Systems, Inc.
+00:0A:5D	Cisco Systems, Inc.
+00:0A:5E	Cisco Systems, Inc.
+00:0A:5F	Cisco Systems, Inc.
+00:0A:60	Cisco Systems, Inc.
+00:0A:61	Cisco Systems, Inc.
+00:0A:62	Cisco Systems, Inc.
+00:0A:63	Cisco Systems, Inc.
+00:0A:64	Cisco Systems, Inc.
+00:0A:65	Cisco Systems, Inc.
+00:0A:66	Cisco Systems, Inc.
+00:0A:67	Cisco Systems, Inc.
+00:0A:68	Cisco Systems, Inc.
+00:0A:69	Cisco Systems, Inc.
+00:0A:6A	Cisco Systems, Inc.
+00:0A:6B	Cisco Systems, Inc.
+00:0A:6C	Cisco Systems, Inc.
+00:0A:6D	Cisco Systems, Inc.
+00:0A:6E	Cisco Systems, Inc.
+00:0A:6F	Cisco Systems, Inc.
+00:0A:70	Cisco Systems, Inc.
+00:0A:71	Cisco Systems, Inc.
+00:0A:72	Cisco Systems, Inc.
+00:0A:73	Cisco Systems, Inc.
+00:0A:74	Cisco Systems, Inc.
+00:0A:75	Cisco Systems, Inc.
+00:0A:76	Cisco Systems, Inc.
+00:0A:77	Cisco Systems, Inc.
+00:0A:78	Cisco Systems, Inc.
+00:0A:79	Cisco Systems, Inc.
+00:0A:7A	Cisco Systems, Inc.
+00:0A:7B	Cisco Systems, Inc.
+00:0A:7C	Cisco Systems, Inc.
+00:0A:7D	Cisco Systems, Inc.
+00:0A:7E	Cisco Systems, Inc.
+00:0A:7F	Cisco Systems, Inc.
+00:0A:80	Cisco Systems, Inc.
+00:0A:81	Cisco Systems, Inc.
+00:0A:82	Cisco Systems, Inc.
+00:0A:83	Cisco Systems, Inc.
+00:0A:84	Cisco Systems, Inc.
+00:0A:85	Cisco Systems, Inc.
+00:0A:86	Cisco Systems, Inc.
+00:0A:87	Cisco Systems, Inc.
+00:0A:88	Cisco Systems, Inc.
+00:0A:89	Cisco Systems, Inc.
+00:0A:8A	Cisco Systems, Inc.
+00:0A:8B	Cisco Systems, Inc.
+00:0A:8C	Cisco Systems, Inc.
+00:0A:8D	Cisco Systems, Inc.
+00:0A:8E	Cisco Systems, Inc.
+00:0A:8F	Cisco Systems, Inc.
+00:0A:90	Cisco Systems, Inc.
+00:0A:91	Cisco Systems, Inc.
+00:0A:92	Cisco Systems, Inc.
+00:0A:93	Cisco Systems, Inc.
+00:0A:94	Cisco Systems, Inc.
+00:0A:95	Cisco Systems, Inc.
+00:0A:96	Cisco Systems, Inc.
+00:0A:97	Cisco Systems, Inc.
+00:0A:98	Cisco Systems, Inc.
+00:0A:99	Cisco Systems, Inc.
+00:0A:9A	Cisco Systems, Inc.
+00:0A:9B	Cisco Systems, Inc.
+00:0A:9C	Cisco Systems, Inc.
+00:0A:9D	Cisco Systems, Inc.
+00:0A:9E	Cisco Systems, Inc.
+00:0A:9F	Cisco Systems, Inc.
+00:0A:A0	Cisco Systems, Inc.
+00:0A:A1	Cisco Systems, Inc.
+00:0A:A2	Cisco Systems, Inc.
+00:0A:A3	Cisco Systems, Inc.
+00:0A:A4	Cisco Systems, Inc.
+00:0A:A5	Cisco Systems, Inc.
+00:0A:A6	Cisco Systems, Inc.
+00:0A:A7	Cisco Systems, Inc.
+00:0A:A8	Cisco Systems, Inc.
+00:0A:A9	Cisco Systems, Inc.
+00:0A:AA	Cisco Systems, Inc.
+00:0A:AB	Cisco Systems, Inc.
+00:0A:AC	Cisco Systems, Inc.
+00:0A:AD	Cisco Systems, Inc.
+00:0A:AE	Cisco Systems, Inc.
+00:0A:AF	Cisco Systems, Inc.
+00:0A:B0	Cisco Systems, Inc.
+00:0A:B1	Cisco Systems, Inc.
+00:0A:B2	Cisco Systems, Inc.
+00:0A:B3	Cisco Systems, Inc.
+00:0A:B4	Cisco Systems, Inc.
+00:0A:B5	Cisco Systems, Inc.
+00:0A:B6	Cisco Systems, Inc.
+00:0A:B7	Cisco Systems, Inc.
+00:0A:B8	Cisco Systems, Inc.
+00:0A:B9	Cisco Systems, Inc.
+00:0A:BA	Cisco Systems, Inc.
+00:0A:BB	Cisco Systems, Inc.
+00:0A:BC	Cisco Systems, Inc.
+00:0A:BD	Cisco Systems, Inc.
+00:0A:BE	Cisco Systems, Inc.
+00:0A:BF	Cisco Systems, Inc.
+00:0A:C0	Cisco Systems, Inc.
+00:0A:C1	Cisco Systems, Inc.
+00:0A:C2	Cisco Systems, Inc.
+00:0A:C3	Cisco Systems, Inc.
+00:0A:C4	Cisco Systems, Inc.
+00:0A:C5	Cisco Systems, Inc.
+00:0A:C6	Cisco Systems, Inc.
+00:0A:C7	Cisco Systems, Inc.
+00:0A:C8	Cisco Systems, Inc.
+00:0A:C9	Cisco Systems, Inc.
+00:0A:CA	Cisco Systems, Inc.
+00:0A:CB	Cisco Systems, Inc.
+00:0A:CC	Cisco Systems, Inc.
+00:0A:CD	Cisco Systems, Inc.
+00:0A:CE	Cisco Systems, Inc.
+00:0A:CF	Cisco Systems, Inc.
+00:0A:D0	Cisco Systems, Inc.
+00:0A:D1	Cisco Systems, Inc.
+00:0A:D2	Cisco Systems, Inc.
+00:0A:D3	Cisco Systems, Inc.
+00:0A:D4	Cisco Systems, Inc.
+00:0A:D5	Cisco Systems, Inc.
+00:0A:D6	Cisco Systems, Inc.
+00:0A:D7	Cisco Systems, Inc.
+00:0A:D8	Cisco Systems, Inc.
+00:0A:D9	Cisco Systems, Inc.
+00:0A:DA	Cisco Systems, Inc.
+00:0A:DB	Cisco Systems, Inc.
+00:0A:DC	Cisco Systems, Inc.
+00:0A:DD	Cisco Systems, Inc.
+00:0A:DE	Cisco Systems, Inc.
+00:0A:DF	Cisco Systems, Inc.
+00:0A:E0	Cisco Systems, Inc.
+00:0A:E1	Cisco Systems, Inc.
+00:0A:E2	Cisco Systems, Inc.
+00:0A:E3	Cisco Systems, Inc.
+00:0A:E4	Cisco Systems, Inc.
+00:0A:E5	Cisco Systems, Inc.
+00:0A:E6	Cisco Systems, Inc.
+00:0A:E7	Cisco Systems, Inc.
+00:0A:E8	Cisco Systems, Inc.
+00:0A:E9	Cisco Systems, Inc.
+00:0A:EA	Cisco Systems, Inc.
+00:0A:EB	Cisco Systems, Inc.
+00:0A:EC	Cisco Systems, Inc.
+00:0A:ED	Cisco Systems, Inc.
+00:0A:EE	Cisco Systems, Inc.
+00:0A:EF	Cisco Systems, Inc.
+00:0A:F0	Cisco Systems, Inc.
+00:0A:F1	Cisco Systems, Inc.
+00:0A:F2	Cisco Systems, Inc.
+00:0A:F3	Cisco Systems, Inc.
+00:0A:F4	Cisco Systems, Inc.
+00:0A:F5	Cisco Systems, Inc.
+00:0A:F6	Cisco Systems, Inc.
+00:0A:F7	Cisco Systems, Inc.
+00:0A:F8	Cisco Systems, Inc.
+00:0A:F9	Cisco Systems, Inc.
+00:0A:FA	Cisco Systems, Inc.
+00:0A:FB	Cisco Systems, Inc.
+00:0A:FC	Cisco Systems, Inc.
+00:0A:FD	Cisco Systems, Inc.
+00:0A:FE	Cisco Systems, Inc.
+00:0A:FF	Cisco Systems, Inc.
+00:0B:00	Cisco Systems, Inc.
+00:0B:01	Cisco Systems, Inc.
+00:0B:02	Cisco Systems, Inc.
+00:0B:03	Cisco Systems, Inc.
+00:0B:04	Cisco Systems, Inc.
+00:0B:05	Cisco Systems, Inc.
+00:0B:06	Cisco Systems, Inc.
+00:0B:07	Cisco Systems, Inc.
+00:0B:08	Cisco Systems, Inc.
+00:0B:09	Cisco Systems, Inc.
+00:0B:0A	Cisco Systems, Inc.
+00:0B:0B	Cisco Systems, Inc.
+00:0B:0C	Cisco Systems, Inc.
+00:0B:0D	Cisco Systems, Inc.
+00:0B:0E	Cisco Systems, Inc.
+00:0B:0F	Cisco Systems, Inc.
+00:0B:10	Cisco Systems, Inc.
+00:0B:11	Cisco Systems, Inc.
+00:0B:12	Cisco Systems, Inc.
+00:0B:13	Cisco Systems, Inc.
+00:0B:14	Cisco Systems, Inc.
+00:0B:15	Cisco Systems, Inc.
+00:0B:16	Cisco Systems, Inc.
+00:0B:17	Cisco Systems, Inc.
+00:0B:18	Cisco Systems, Inc.
+00:0B:19	Cisco Systems, Inc.
+00:0B:1A	Cisco Systems, Inc.
+00:0B:1B	Cisco Systems, Inc.
+00:0B:1C	Cisco Systems, Inc.
+00:0B:1D	Cisco Systems, Inc.
+00:0B:1E	Cisco Systems, Inc.
+00:0B:1F	Cisco Systems, Inc.
+00:0B:20	Cisco Systems, Inc.
+00:0B:21	Cisco Systems, Inc.
+00:0B:22	Cisco Systems, Inc.
+00:0B:23	Cisco Systems, Inc.
+00:0B:24	Cisco Systems, Inc.
+00:0B:25	Cisco Systems, Inc.
+00:0B:26	Cisco Systems, Inc.
+00:0B:27	Cisco Systems, Inc.
+00:0B:28	Cisco Systems, Inc.
+00:0B:29	Cisco Systems, Inc.
+00:0B:2A	Cisco Systems, Inc.
+00:0B:2B	Cisco Systems, Inc.
+00:0B:2C	Cisco Systems, Inc.
+00:0B:2D	Cisco Systems, Inc.
+00:0B:2E	Cisco Systems, Inc.
+00:0B:2F	Cisco Systems, Inc.
+00:0B:30	Cisco Systems, Inc.
+00:0B:31	Cisco Systems, Inc.
+00:0B:32	Cisco Systems, Inc.
+00:0B:33	Cisco Systems, Inc.
+00:0B:34	Cisco Systems, Inc.
+00:0B:35	Cisco Systems, Inc.
+00:0B:36	Cisco Systems, Inc.
+00:0B:37	Cisco Systems, Inc.
+00:0B:38	Cisco Systems, Inc.
+00:0B:39	Cisco Systems, Inc.
+00:0B:3A	Cisco Systems, Inc.
+00:0B:3B	Cisco Systems, Inc.
+00:0B:3C	Cisco Systems, Inc.
+00:0B:3D	Cisco Systems, Inc.
+00:0B:3E	Cisco Systems, Inc.
+00:0B:3F	Cisco Systems, Inc.
+00:0B:40	Cisco Systems, Inc.
+00:0B:41	Cisco Systems, Inc.
+00:0B:42	Cisco Systems, Inc.
+00:0B:43	Cisco Systems, Inc.
+00:0B:44	Cisco Systems, Inc.
+00:0B:45	Cisco Systems, Inc.
+00:0B:46	Cisco Systems, Inc.
+00:0B:47	Cisco Systems, Inc.
+00:0B:48	Cisco Systems, Inc.
+00:0B:49	Cisco Systems, Inc.
+00:0B:4A	Cisco Systems, Inc.
+00:0B:4B	Cisco Systems, Inc.
+00:0B:4C	Cisco Systems, Inc.
+00:0B:4D	Cisco Systems, Inc.
+00:0B:4E	Cisco Systems, Inc.
+00:0B:4F	Cisco Systems, Inc.
+00:0B:50	Cisco Systems, Inc.
+00:0B:51	Cisco Systems, Inc.
+00:0B:52	Cisco Systems, Inc.
+00:0B:53	Cisco Systems, Inc.
+00:0B:54	Cisco Systems, Inc.
+00:0B:55	Cisco Systems, Inc.
+00:0B:56	Cisco Systems, Inc.
+00:0B:57	Cisco Systems, Inc.
+00:0B:58	Cisco Systems, Inc.
+00:0B:59	Cisco Systems, Inc.
+00:0B:5A	Cisco Systems, Inc.
+00:0B:5B	Cisco Systems, Inc.
+00:0B:5C	Cisco Systems, Inc.
+00:0B:5D	Cisco Systems, Inc.
+00:0B:5E	Cisco Systems, Inc.
+00:0B:5F	Cisco Systems, Inc.
+00:0B:60	Cisco Systems, Inc.
+00:0B:61	Cisco Systems, Inc.
+00:0B:62	Cisco Systems, Inc.
+00:0B:63	Cisco Systems, Inc.
+00:0B:64	Cisco Systems, Inc.
+00:0B:65	Cisco Systems, Inc.
+00:0B:66	Cisco Systems, Inc.
+00:0B:67	Cisco Systems, Inc.
+00:0B:68	Cisco Systems, Inc.
+00:0B:69	Cisco Systems, Inc.
+00:0B:6A	Cisco Systems, Inc.
+00:0B:6B	Cisco Systems, Inc.
+00:0B:6C	Cisco Systems, Inc.
+00:0B:6D	Cisco Systems, Inc.
+00:0B:6E	Cisco Systems, Inc.
+00:0B:6F	Cisco Systems, Inc.
+00:0B:70	Cisco Systems, Inc.
+00:0B:71	Cisco Systems, Inc.
+00:0B:72	Cisco Systems, Inc.
+00:0B:73	Cisco Systems, Inc.
+00:0B:74	Cisco Systems, Inc.
+00:0B:75	Cisco Systems, Inc.
+00:0B:76	Cisco Systems, Inc.
+00:0B:77	Cisco Systems, Inc.
+00:0B:78	Cisco Systems, Inc.
+00:0B:79	Cisco Systems, Inc.
+00:0B:7A	Cisco Systems, Inc.
+00:0B:7B	Cisco Systems, Inc.
+00:0B:7C	Cisco Systems, Inc.
+00:0B:7D	Cisco Systems, Inc.
+00:0B:7E	Cisco Systems, Inc.
+00:0B:7F	Cisco Systems, Inc.
+00:0B:80	Cisco Systems, Inc.
+00:0B:81	Cisco Systems, Inc.
+00:0B:82	Cisco Systems, Inc.
+00:0B:83	Cisco Systems, Inc.
+00:0B:84	Cisco Systems, Inc.
+00:0B:85	Cisco Systems, Inc.
+00:0B:86	Cisco Systems, Inc.
+00:0B:87	Cisco Systems, Inc.
+00:0B:88	Cisco Systems, Inc.
+00:0B:89	Cisco Systems, Inc.
+00:0B:8A	Cisco Systems, Inc.
+00:0B:8B	Cisco Systems, Inc.
+00:0B:8C	Cisco Systems, Inc.
+00:0B:8D	Cisco Systems, Inc.
+00:0B:8E	Cisco Systems, Inc.
+00:0B:8F	Cisco Systems, Inc.
+00:0B:90	Cisco Systems, Inc.
+00:0B:91	Cisco Systems, Inc.
+00:0B:92	Cisco Systems, Inc.
+00:0B:93	Cisco Systems, Inc.
+00:0B:94	Cisco Systems, Inc.
+00:0B:95	Cisco Systems, Inc.
+00:0B:96	Cisco Systems, Inc.
+00:0B:97	Cisco Systems, Inc.
+00:0B:98	Cisco Systems, Inc.
+00:0B:99	Cisco Systems, Inc.
+00:0B:9A	Cisco Systems, Inc.
+00:0B:9B	Cisco Systems, Inc.
+00:0B:9C	Cisco Systems, Inc.
+00:0B:9D	Cisco Systems, Inc.
+00:0B:9E	Cisco Systems, Inc.
+00:0B:9F	Cisco Systems, Inc.
+00:0B:A0	Cisco Systems, Inc.
+00:0B:A1	Cisco Systems, Inc.
+00:0B:A2	Cisco Systems, Inc.
+00:0B:A3	Cisco Systems, Inc.
+00:0B:A4	Cisco Systems, Inc.
+00:0B:A5	Cisco Systems, Inc.
+00:0B:A6	Cisco Systems, Inc.
+00:0B:A7	Cisco Systems, Inc.
+00:0B:A8	Cisco Systems, Inc.
+00:0B:A9	Cisco Systems, Inc.
+00:0B:AA	Cisco Systems, Inc.
+00:0B:AB	Cisco Systems, Inc.
+00:0B:AC	Cisco Systems, Inc.
+00:0B:AD	Cisco Systems, Inc.
+00:0B:AE	Cisco Systems, Inc.
+00:0B:AF	Cisco Systems, Inc.
+00:0B:B0	Cisco Systems, Inc.
+00:0B:B1	Cisco Systems, Inc.
+00:0B:B2	Cisco Systems, Inc.
+00:0B:B3	Cisco Systems, Inc.
+00:0B:B4	Cisco Systems, Inc.
+00:0B:B5	Cisco Systems, Inc.
+00:0B:B6	Cisco Systems, Inc.
+00:0B:B7	Cisco Systems, Inc.
+00:0B:B8	Cisco Systems, Inc.
+00:0B:B9	Cisco Systems, Inc.
+00:0B:BA	Cisco Systems, Inc.
+00:0B:BB	Cisco Systems, Inc.
+00:0B:BC	Cisco Systems, Inc.
+00:0B:BD	Cisco Systems, Inc.
+00:0B:BE	Cisco Systems, Inc.
+00:0B:BF	Cisco Systems, Inc.
+00:0B:C0	Cisco Systems, Inc.
+00:0B:C1	Cisco Systems, Inc.
+00:0B:C2	Cisco Systems, Inc.
+00:0B:C3	Cisco Systems, Inc.
+00:0B:C4	Cisco Systems, Inc.
+00:0B:C5	Cisco Systems, Inc.
+00:0B:C6	Cisco Systems, Inc.
+00:0B:C7	Cisco Systems, Inc.
+00:0B:C8	Cisco Systems, Inc.
+00:0B:C9	Cisco Systems, Inc.
+00:0B:CA	Cisco Systems, Inc.
+00:0B:CB	Cisco Systems, Inc.
+00:0B:CC	Cisco Systems, Inc.
+00:0B:CD	Cisco Systems, Inc.
+00:0B:CE	Cisco Systems, Inc.
+00:0B:CF	Cisco Systems, Inc.
+00:0B:D0	Cisco Systems, Inc.
+00:0B:D1	Cisco Systems, Inc.
+00:0B:D2	Cisco Systems, Inc.
+00:0B:D3	Cisco Systems, Inc.
+00:0B:D4	Cisco Systems, Inc.
+00:0B:D5	Cisco Systems, Inc.
+00:0B:D6	Cisco Systems, Inc.
+00:0B:D7	Cisco Systems, Inc.
+00:0B:D8	Cisco Systems, Inc.
+00:0B:D9	Cisco Systems, Inc.
+00:0B:DA	Cisco Systems, Inc.
+00:0B:DB	Cisco Systems, Inc.
+00:0B:DC	Cisco Systems, Inc.
+00:0B:DD	Cisco Systems, Inc.
+00:0B:DE	Cisco Systems, Inc.
+00:0B:DF	Cisco Systems, Inc.
+00:0B:E0	Cisco Systems, Inc.
+00:0B:E1	Cisco Systems, Inc.
+00:0B:E2	Cisco Systems, Inc.
+00:0B:E3	Cisco Systems, Inc.
+00:0B:E4	Cisco Systems, Inc.
+00:0B:E5	Cisco Systems, Inc.
+00:0B:E6	Cisco Systems, Inc.
+00:0B:E7	Cisco Systems, Inc.
+00:0B:E8	Cisco Systems, Inc.
+00:0B:E9	Cisco Systems, Inc.
+00:0B:EA	Cisco Systems, Inc.
+00:0B:EB	Cisco Systems, Inc.
+00:0B:EC	Cisco Systems, Inc.
+00:0B:ED	Cisco Systems, Inc.
+00:0B:EE	Cisco Systems, Inc.
+00:0B:EF	Cisco Systems, Inc.
+00:0B:F0	Cisco Systems, Inc.
+00:0B:F1	Cisco Systems, Inc.
+00:0B:F2	Cisco Systems, Inc.
+00:0B:F3	Cisco Systems, Inc.
+00:0B:F4	Cisco Systems, Inc.
+00:0B:F5	Cisco Systems, Inc.
+00:0B:F6	Cisco Systems, Inc.
+00:0B:F7	Cisco Systems, Inc.
+00:0B:F8	Cisco Systems, Inc.
+00:0B:F9	Cisco Systems, Inc.
+00:0B:FA	Cisco Systems, Inc.
+00:0B:FB	Cisco Systems, Inc.
+00:0B:FC	Cisco Systems, Inc.
+00:0B:FD	Cisco Systems, Inc.
+00:0B:FE	Cisco Systems, Inc.
+00:0B:FF	Cisco Systems, Inc.
+00:0C:00	Cisco Systems, Inc.
+00:0C:01	Cisco Systems, Inc.
+00:0C:02	Cisco Systems, Inc.
+00:0C:03	Cisco Systems, Inc.
+00:0C:04	Cisco Systems, Inc.
+00:0C:05	Cisco Systems, Inc.
+00:0C:06	Cisco Systems, Inc.
+00:0C:07	Cisco Systems, Inc.
+00:0C:08	Cisco Systems, Inc.
+00:0C:09	Cisco Systems, Inc.
+00:0C:0A	Cisco Systems, Inc.
+00:0C:0B	Cisco Systems, Inc.
+00:0C:0C	Cisco Systems, Inc.
+00:0C:0D	Cisco Systems, Inc.
+00:0C:0E	Cisco Systems, Inc.
+00:0C:0F	Cisco Systems, Inc.
+00:0C:10	Cisco Systems, Inc.
+00:0C:11	Cisco Systems, Inc.
+00:0C:12	Cisco Systems, Inc.
+00:0C:13	Cisco Systems, Inc.
+00:0C:14	Cisco Systems, Inc.
+00:0C:15	Cisco Systems, Inc.
+00:0C:16	Cisco Systems, Inc.
+00:0C:17	Cisco Systems, Inc.
+00:0C:18	Cisco Systems, Inc.
+00:0C:19	Cisco Systems, Inc.
+00:0C:1A	Cisco Systems, Inc.
+00:0C:1B	Cisco Systems, Inc.
+00:0C:1C	Cisco Systems, Inc.
+00:0C:1D	Cisco Systems, Inc.
+00:0C:1E	Cisco Systems, Inc.
+00:0C:1F	Cisco Systems, Inc.
+00:0C:20	Cisco Systems, Inc.
+00:0C:21	Cisco Systems, Inc.
+00:0C:22	Cisco Systems, Inc.
+00:0C:23	Cisco Systems, Inc.
+00:0C:24	Cisco Systems, Inc.
+00:0C:25	Cisco Systems, Inc.
+00:0C:26	Cisco Systems, Inc.
+00:0C:27	Cisco Systems, Inc.
+00:0C:28	Cisco Systems, Inc.
+00:0C:29	Cisco Systems, Inc.
+00:0C:2A	Cisco Systems, Inc.
+00:0C:2B	Cisco Systems, Inc.
+00:0C:2C	Cisco Systems, Inc.
+00:0C:2D	Cisco Systems, Inc.
+00:0C:2E	Cisco Systems, Inc.
+00:0C:2F	Cisco Systems, Inc.
+00:0C:30	Cisco Systems, Inc.
+00:0C:31	Cisco Systems, Inc.
+00:0C:32	Cisco Systems, Inc.
+00:0C:33	Cisco Systems, Inc.
+00:0C:34	Cisco Systems, Inc.
+00:0C:35	Cisco Systems, Inc.
+00:0C:36	Cisco Systems, Inc.
+00:0C:37	Cisco Systems, Inc.
+00:0C:38	Cisco Systems, Inc.
+00:0C:39	Cisco Systems, Inc.
+00:0C:3A	Cisco Systems, Inc.
+00:0C:3B	Cisco Systems, Inc.
+00:0C:3C	Cisco Systems, Inc.
+00:0C:3D	Cisco Systems, Inc.
+00:0C:3E	Cisco Systems, Inc.
+00:0C:3F	Cisco Systems, Inc.
+00:0C:40	Cisco Systems, Inc.
+00:0C:41	Cisco Systems, Inc.
+00:0C:42	Cisco Systems, Inc.
+00:0C:43	Cisco Systems, Inc.
+00:0C:44	Cisco Systems, Inc.
+00:0C:45	Cisco Systems, Inc.
+00:0C:46	Cisco Systems, Inc.
+00:0C:47	Cisco Systems, Inc.
+00:0C:48	Cisco Systems, Inc.
+00:0C:49	Cisco Systems, Inc.
+00:0C:4A	Cisco Systems, Inc.
+00:0C:4B	Cisco Systems, Inc.
+00:0C:4C	Cisco Systems, Inc.
+00:0C:4D	Cisco Systems, Inc.
+00:0C:4E	Cisco Systems, Inc.
+00:0C:4F	Cisco Systems, Inc.
+00:0C:50	Cisco Systems, Inc.
+00:0C:51	Cisco Systems, Inc.
+00:0C:52	Cisco Systems, Inc.
+00:0C:53	Cisco Systems, Inc.
+00:0C:54	Cisco Systems, Inc.
+00:0C:55	Cisco Systems, Inc.
+00:0C:56	Cisco Systems, Inc.
+00:0C:57	Cisco Systems, Inc.
+00:0C:58	Cisco Systems, Inc.
+00:0C:59	Cisco Systems, Inc.
+00:0C:5A	Cisco Systems, Inc.
+00:0C:5B	Cisco Systems, Inc.
+00:0C:5C	Cisco Systems, Inc.
+00:0C:5D	Cisco Systems, Inc.
+00:0C:5E	Cisco Systems, Inc.
+00:0C:5F	Cisco Systems, Inc.
+00:0C:60	Cisco Systems, Inc.
+00:0C:61	Cisco Systems, Inc.
+00:0C:62	Cisco Systems, Inc.
+00:0C:63	Cisco Systems, Inc.
+00:0C:64	Cisco Systems, Inc.
+00:0C:65	Cisco Systems, Inc.
+00:0C:66	Cisco Systems, Inc.
+00:0C:67	Cisco Systems, Inc.
+00:0C:68	Cisco Systems, Inc.
+00:0C:69	Cisco Systems, Inc.
+00:0C:6A	Cisco Systems, Inc.
+00:0C:6B	Cisco Systems, Inc.
+00:0C:6C	Cisco Systems, Inc.
+00:0C:6D	Cisco Systems, Inc.
+00:0C:6E	Cisco Systems, Inc.
+00:0C:6F	Cisco Systems, Inc.
+00:0C:70	Cisco Systems, Inc.
+00:0C:71	Cisco Systems, Inc.
+00:0C:72	Cisco Systems, Inc.
+00:0C:73	Cisco Systems, Inc.
+00:0C:74	Cisco Systems, Inc.
+00:0C:75	Cisco Systems, Inc.
+00:0C:76	Cisco Systems, Inc.
+00:0C:77	Cisco Systems, Inc.
+00:0C:78	Cisco Systems, Inc.
+00:0C:79	Cisco Systems, Inc.
+00:0C:7A	Cisco Systems, Inc.
+00:0C:7B	Cisco Systems, Inc.
+00:0C:7C	Cisco Systems, Inc.
+00:0C:7D	Cisco Systems, Inc.
+00:0C:7E	Cisco Systems, Inc.
+00:0C:7F	Cisco Systems, Inc.
+00:0C:80	Cisco Systems, Inc.
+00:0C:81	Cisco Systems, Inc.
+00:0C:82	Cisco Systems, Inc.
+00:0C:83	Cisco Systems, Inc.
+00:0C:84	Cisco Systems, Inc.
+00:0C:85	Cisco Systems, Inc.
+00:0C:86	Cisco Systems, Inc.
+00:0C:87	Cisco Systems, Inc.
+00:0C:88	Cisco Systems, Inc.
+00:0C:89	Cisco Systems, Inc.
+00:0C:8A	Cisco Systems, Inc.
+00:0C:8B	Cisco Systems, Inc.
+00:0C:8C	Cisco Systems, Inc.
+00:0C:8D	Cisco Systems, Inc.
+00:0C:8E	Cisco Systems, Inc.
+00:0C:8F	Cisco Systems, Inc.
+00:0C:90	Cisco Systems, Inc.
+00:0C:91	Cisco Systems, Inc.
+00:0C:92	Cisco Systems, Inc.
+00:0C:93	Cisco Systems, Inc.
+00:0C:94	Cisco Systems, Inc.
+00:0C:95	Cisco Systems, Inc.
+00:0C:96	Cisco Systems, Inc.
+00:0C:97	Cisco Systems, Inc.
+00:0C:98	Cisco Systems, Inc.
+00:0C:99	Cisco Systems, Inc.
+00:0C:9A	Cisco Systems, Inc.
+00:0C:9B	Cisco Systems, Inc.
+00:0C:9C	Cisco Systems, Inc.
+00:0C:9D	Cisco Systems, Inc.
+00:0C:9E	Cisco Systems, Inc.
+00:0C:9F	Cisco Systems, Inc.
+00:0C:A0	Cisco Systems, Inc.
+00:0C:A1	Cisco Systems, Inc.
+00:0C:A2	Cisco Systems, Inc.
+00:0C:A3	Cisco Systems, Inc.
+00:0C:A4	Cisco Systems, Inc.
+00:0C:A5	Cisco Systems, Inc.
+00:0C:A6	Cisco Systems, Inc.
+00:0C:A7	Cisco Systems, Inc.
+00:0C:A8	Cisco Systems, Inc.
+00:0C:A9	Cisco Systems, Inc.
+00:0C:AA	Cisco Systems, Inc.
+00:0C:AB	Cisco Systems, Inc.
+00:0C:AC	Cisco Systems, Inc.
+00:0C:AD	Cisco Systems, Inc.
+00:0C:AE	Cisco Systems, Inc.
+00:0C:AF	Cisco Systems, Inc.
+00:0C:B0	Cisco Systems, Inc.
+00:0C:B1	Cisco Systems, Inc.
+00:0C:B2	Cisco Systems, Inc.
+00:0C:B3	Cisco Systems, Inc.
+00:0C:B4	Cisco Systems, Inc.
+00:0C:B5	Cisco Systems, Inc.
+00:0C:B6	Cisco Systems, Inc.
+00:0C:B7	Cisco Systems, Inc.
+00:0C:B8	Cisco Systems, Inc.
+00:0C:B9	Cisco Systems, Inc.
+00:0C:BA	Cisco Systems, Inc.
+00:0C:BB	Cisco Systems, Inc.
+00:0C:BC	Cisco Systems, Inc.
+00:0C:BD	Cisco Systems, Inc.
+00:0C:BE	Cisco Systems, Inc.
+00:0C:BF	Cisco Systems, Inc.
+00:0C:C0	Cisco Systems, Inc.
+00:0C:C1	Cisco Systems, Inc.
+00:0C:C2	Cisco Systems, Inc.
+00:0C:C3	Cisco Systems, Inc.
+00:0C:C4	Cisco Systems, Inc.
+00:0C:C5	Cisco Systems, Inc.
+00:0C:C6	Cisco Systems, Inc.
+00:0C:C7	Cisco Systems, Inc.
+00:0C:C8	Cisco Systems, Inc.
+00:0C:C9	Cisco Systems, Inc.
+00:0C:CA	Cisco Systems, Inc.
+00:0C:CB	Cisco Systems, Inc.
+00:0C:CC	Cisco Systems, Inc.
+00:0C:CD	Cisco Systems, Inc.
+00:0C:CE	Cisco Systems, Inc.
+00:0C:CF	Cisco Systems, Inc.
+00:0C:D0	Cisco Systems, Inc.
+00:0C:D1	Cisco Systems, Inc.
+00:0C:D2	Cisco Systems, Inc.
+00:0C:D3	Cisco Systems, Inc.
+00:0C:D4	Cisco Systems, Inc.
+00:0C:D5	Cisco Systems, Inc.
+00:0C:D6	Cisco Systems, Inc.
+00:0C:D7	Cisco Systems, Inc.
+00:0C:D8	Cisco Systems, Inc.
+00:0C:D9	Cisco Systems, Inc.
+00:0C:DA	Cisco Systems, Inc.
+00:0C:DB	Cisco Systems, Inc.
+00:0C:DC	Cisco Systems, Inc.
+00:0C:DD	Cisco Systems, Inc.
+00:0C:DE	Cisco Systems, Inc.
+00:0C:DF	Cisco Systems, Inc.
+00:0C:E0	Cisco Systems, Inc.
+00:0C:E1	Cisco Systems, Inc.
+00:0C:E2	Cisco Systems, Inc.
+00:0C:E3	Cisco Systems, Inc.
+00:0C:E4	Cisco Systems, Inc.
+00:0C:E5	Cisco Systems, Inc.
+00:0C:E6	Cisco Systems, Inc.
+00:0C:E7	Cisco Systems, Inc.
+00:0C:E8	Cisco Systems, Inc.
+00:0C:E9	Cisco Systems, Inc.
+00:0C:EA	Cisco Systems, Inc.
+00:0C:EB	Cisco Systems, Inc.
+00:0C:EC	Cisco Systems, Inc.
+00:0C:ED	Cisco Systems, Inc.
+00:0C:EE	Cisco Systems, Inc.
+00:0C:EF	Cisco Systems, Inc.
+00:0C:F0	Cisco Systems, Inc.
+00:0C:F1	Cisco Systems, Inc.
+00:0C:F2	Cisco Systems, Inc.
+00:0C:F3	Cisco Systems, Inc.
+00:0C:F4	Cisco Systems, Inc.
+00:0C:F5	Cisco Systems, Inc.
+00:0C:F6	Cisco Systems, Inc.
+00:0C:F7	Cisco Systems, Inc.
+00:0C:F8	Cisco Systems, Inc.
+00:0C:F9	Cisco Systems, Inc.
+00:0C:FA	Cisco Systems, Inc.
+00:0C:FB	Cisco Systems, Inc.
+00:0C:FC	Cisco Systems, Inc.
+00:0C:FD	Cisco Systems, Inc.
+00:0C:FE	Cisco Systems, Inc.
+00:0C:FF	Cisco Systems, Inc.
+
+# Microsoft Corporation
+00:0D:3A	Microsoft Corporation
+00:12:17	Microsoft Corporation
+00:15:5D	Microsoft Corporation
+00:17:F5	Microsoft Corporation
+00:19:B2	Microsoft Corporation
+00:1D:D1	Microsoft Corporation
+00:22:48	Microsoft Corporation
+00:25:5C	Microsoft Corporation
+00:27:20	Microsoft Corporation
+08:00:27	Microsoft Corporation
+44:45:53	Microsoft Corporation
+50:1A:C5	Microsoft Corporation
+64:31:50	Microsoft Corporation
+70:B5:99	Microsoft Corporation
+88:53:D4	Microsoft Corporation
+98:35:71	Microsoft Corporation
+9C:B6:54	Microsoft Corporation
+B4:75:21	Microsoft Corporation
+BC:5E:A4	Microsoft Corporation
+D4:3D:7E	Microsoft Corporation
+DC:3B:30	Microsoft Corporation
+EC:0E:C4	Microsoft Corporation
+F0:04:08	Microsoft Corporation
+F4:8E:09	Microsoft Corporation
+F8:16:54	Microsoft Corporation
+
+# VMware, Inc.
+00:05:69	VMware, Inc.
+00:0C:29	VMware, Inc.
+00:1C:14	VMware, Inc.
+00:1E:0B	VMware, Inc.
+00:1F:4B	VMware, Inc.
+00:20:33	VMware, Inc.
+00:21:5A	VMware, Inc.
+00:22:48	VMware, Inc.
+00:23:24	VMware, Inc.
+00:24:E8	VMware, Inc.
+00:25:77	VMware, Inc.
+00:26:51	VMware, Inc.
+00:27:1E	VMware, Inc.
+00:50:56	VMware, Inc.
+00:50:56	VMware, Inc.
+
+# Realtek Semiconductor Corp.
+00:05:5D	Realtek Semiconductor Corp.
+00:07:95	Realtek Semiconductor Corp.
+00:08:A1	Realtek Semiconductor Corp.
+00:0E:C6	Realtek Semiconductor Corp.
+00:10:B5	Realtek Semiconductor Corp.
+00:11:85	Realtek Semiconductor Corp.
+00:11:DB	Realtek Semiconductor Corp.
+00:13:46	Realtek Semiconductor Corp.
+00:14:2A	Realtek Semiconductor Corp.
+00:15:58	Realtek Semiconductor Corp.
+00:16:06	Realtek Semiconductor Corp.
+00:16:CE	Realtek Semiconductor Corp.
+00:17:4C	Realtek Semiconductor Corp.
+00:18:36	Realtek Semiconductor Corp.
+00:18:F7	Realtek Semiconductor Corp.
+00:19:21	Realtek Semiconductor Corp.
+00:19:CB	Realtek Semiconductor Corp.
+00:1A:2B	Realtek Semiconductor Corp.
+00:1A:73	Realtek Semiconductor Corp.
+00:1B:9E	Realtek Semiconductor Corp.
+00:1C:B7	Realtek Semiconductor Corp.
+00:1D:11	Realtek Semiconductor Corp.
+00:1E:06	Realtek Semiconductor Corp.
+00:1E:2D	Realtek Semiconductor Corp.
+00:1E:C2	Realtek Semiconductor Corp.
+00:1F:E2	Realtek Semiconductor Corp.
+00:20:AF	Realtek Semiconductor Corp.
+00:21:91	Realtek Semiconductor Corp.
+00:22:68	Realtek Semiconductor Corp.
+00:22:FB	Realtek Semiconductor Corp.
+00:23:5A	Realtek Semiconductor Corp.
+00:23:CD	Realtek Semiconductor Corp.
+00:24:21	Realtek Semiconductor Corp.
+00:24:7E	Realtek Semiconductor Corp.
+00:25:86	Realtek Semiconductor Corp.
+00:26:2D	Realtek Semiconductor Corp.
+00:27:19	Realtek Semiconductor Corp.
+00:E0:4C	Realtek Semiconductor Corp.
+08:10:74	Realtek Semiconductor Corp.
+10:7C:61	Realtek Semiconductor Corp.
+14:8F:C6	Realtek Semiconductor Corp.
+18:31:BF	Realtek Semiconductor Corp.
+24:0A:64	Realtek Semiconductor Corp.
+2C:54:CF	Realtek Semiconductor Corp.
+34:4B:50	Realtek Semiconductor Corp.
+38:3A:21	Realtek Semiconductor Corp.
+40:9F:C7	Realtek Semiconductor Corp.
+48:2B:AE	Realtek Semiconductor Corp.
+54:04:A6	Realtek Semiconductor Corp.
+60:D8:19	Realtek Semiconductor Corp.
+6C:AD:F8	Realtek Semiconductor Corp.
+74:DA:38	Realtek Semiconductor Corp.
+78:54:2E	Realtek Semiconductor Corp.
+80:EE:73	Realtek Semiconductor Corp.
+88:D7:F7	Realtek Semiconductor Corp.
+98:4B:E1	Realtek Semiconductor Corp.
+A0:48:1C	Realtek Semiconductor Corp.
+AC:9A:78	Realtek Semiconductor Corp.
+B4:28:F7	Realtek Semiconductor Corp.
+B8:EE:0E	Realtek Semiconductor Corp.
+BC:AE:C5	Realtek Semiconductor Corp.
+C8:3A:6B	Realtek Semiconductor Corp.
+CC:40:D0	Realtek Semiconductor Corp.
+D4:85:64	Realtek Semiconductor Corp.
+D8:EB:46	Realtek Semiconductor Corp.
+E0:06:E6	Realtek Semiconductor Corp.
+EC:21:9F	Realtek Semiconductor Corp.
+F4:6D:04	Realtek Semiconductor Corp.
+F8:1A:67	Realtek Semiconductor Corp.
+FC:EC:DA	Realtek Semiconductor Corp.
+
+# Qualcomm
+00:16:AB	Qualcomm
+00:1A:9A	Qualcomm
+00:1E:3F	Qualcomm
+00:1F:7E	Qualcomm
+00:21:27	Qualcomm
+00:22:43	Qualcomm
+00:22:FB	Qualcomm
+00:24:21	Qualcomm
+00:24:DC	Qualcomm
+00:26:5A	Qualcomm
+00:27:1F	Qualcomm
+08:9E:01	Qualcomm
+10:C3:7B	Qualcomm
+2C:56:DC	Qualcomm
+34:17:EB	Qualcomm
+3C:A6:16	Qualcomm
+44:96:2B	Qualcomm
+4C:A9:28	Qualcomm
+50:3E:AA	Qualcomm
+58:94:CF	Qualcomm
+6C:5E:AB	Qualcomm
+74:1A:AE	Qualcomm
+8C:56:C5	Qualcomm
+9C:64:5E	Qualcomm
+A8:9F:FA	Qualcomm
+AC:4B:C3	Qualcomm
+B0:7F:B9	Qualcomm
+B8:55:10	Qualcomm
+BC:47:60	Qualcomm
+C8:FE:30	Qualcomm
+D8:2D:9B	Qualcomm
+DC:A6:32	Qualcomm
+E8:99:5A	Qualcomm
+E8:E7:32	Qualcomm
+F4:44:50	Qualcomm
+F8:44:63	Qualcomm
+
+# Atheros Communications
+00:03:2F	Atheros Communications
+00:0B:6B	Atheros Communications
+00:11:95	Atheros Communications
+00:12:BF	Atheros Communications
+00:13:49	Atheros Communications
+00:14:BF	Atheros Communications
+00:15:6D	Atheros Communications
+00:16:B6	Atheros Communications
+00:16:EA	Atheros Communications
+00:17:3F	Atheros Communications
+00:18:E7	Atheros Communications
+00:19:7D	Atheros Communications
+00:1A:38	Atheros Communications
+00:1B:11	Atheros Communications
+00:1C:26	Atheros Communications
+00:1D:7E	Atheros Communications
+00:1E:2A	Atheros Communications
+00:1F:7E	Atheros Communications
+00:21:00	Atheros Communications
+00:22:43	Atheros Communications
+00:23:7C	Atheros Communications
+00:24:14	Atheros Communications
+00:25:2C	Atheros Communications
+00:26:2D	Atheros Communications
+00:27:1F	Atheros Communications
+08:9E:01	Atheros Communications
+10:C3:7B	Atheros Communications
+2C:56:DC	Atheros Communications
+34:17:EB	Atheros Communications
+3C:A6:16	Atheros Communications
+44:96:2B	Atheros Communications
+4C:A9:28	Atheros Communications
+50:3E:AA	Atheros Communications
+58:94:CF	Atheros Communications
+6C:5E:AB	Atheros Communications
+74:1A:AE	Atheros Communications
+8C:56:C5	Atheros Communications
+9C:64:5E	Atheros Communications
+A8:9F:FA	Atheros Communications
+AC:4B:C3	Atheros Communications
+B0:7F:B9	Atheros Communications
+B8:55:10	Atheros Communications
+BC:47:60	Atheros Communications
+C8:FE:30	Atheros Communications
+D8:2D:9B	Atheros Communications
+DC:A6:32	Atheros Communications
+E8:99:5A	Atheros Communications
+E8:E7:32	Atheros Communications
+F4:44:50	Atheros Communications
+F8:44:63	Atheros Communications
+
+# D-Link Corporation
+00:05:91	D-Link Corporation
+00:0B:6D	D-Link Corporation
+00:0D:88	D-Link Corporation
+00:0E:89	D-Link Corporation
+00:0F:3D	D-Link Corporation
+00:11:95	D-Link Corporation
+00:13:46	D-Link Corporation
+00:15:E9	D-Link Corporation
+00:17:9A	D-Link Corporation
+00:18:E7	D-Link Corporation
+00:19:5B	D-Link Corporation
+00:1A:A1	D-Link Corporation
+00:1B:11	D-Link Corporation
+00:1C:F0	D-Link Corporation
+00:1D:C0	D-Link Corporation
+00:1E:58	D-Link Corporation
+00:1F:3F	D-Link Corporation
+00:21:91	D-Link Corporation
+00:22:B0	D-Link Corporation
+00:24:14	D-Link Corporation
+00:25:9C	D-Link Corporation
+00:26:5B	D-Link Corporation
+14:D6:4D	D-Link Corporation
+28:10:7B	D-Link Corporation
+2C:33:11	D-Link Corporation
+38:07:4D	D-Link Corporation
+5C:DD:70	D-Link Corporation
+78:54:2E	D-Link Corporation
+84:C6:91	D-Link Corporation
+88:25:93	D-Link Corporation
+A4:90:05	D-Link Corporation
+B4:75:21	D-Link Corporation
+C4:17:FE	D-Link Corporation
+CC:B2:1E	D-Link Corporation
+D8:FE:E3	D-Link Corporation
+EC:1A:59	D-Link Corporation
+F0:7D:68	D-Link Corporation
+F4:0E:DB	D-Link Corporation
+FC:EC:DA	D-Link Corporation
+
+# NETGEAR
+00:09:5B	NETGEAR
+00:0F:B9	NETGEAR
+00:11:02	NETGEAR
+00:14:6C	NETGEAR
+00:15:58	NETGEAR
+00:18:4D	NETGEAR
+00:1A:2B	NETGEAR
+00:1B:2F	NETGEAR
+00:1C:40	NETGEAR
+00:1D:7E	NETGEAR
+00:1E:2A	NETGEAR
+00:1F:33	NETGEAR
+00:21:00	NETGEAR
+00:22:3F	NETGEAR
+00:23:5A	NETGEAR
+00:24:21	NETGEAR
+00:25:9C	NETGEAR
+00:26:F2	NETGEAR
+00:27:19	NETGEAR
+08:36:C9	NETGEAR
+10:0D:32	NETGEAR
+20:0C:C8	NETGEAR
+20:4E:7F	NETGEAR
+2C:30:19	NETGEAR
+38:94:ED	NETGEAR
+4C:60:DE	NETGEAR
+6C:B0:CE	NETGEAR
+74:44:01	NETGEAR
+84:AD:34	NETGEAR
+8C:3D:82	NETGEAR
+9C:3D:CF	NETGEAR
+A4:2B:8C	NETGEAR
+B0:7F:B9	NETGEAR
+B0:B9:8E	NETGEAR
+BC:52:B7	NETGEAR
+C4:04:15	NETGEAR
+C4:3D:65	NETGEAR
+C8:93:46	NETGEAR
+D4:6E:0E	NETGEAR
+DC:11:81	NETGEAR
+E0:46:9A	NETGEAR
+E8:FC:AF	NETGEAR
+F4:92:BF	NETGEAR
+F8:73:94	NETGEAR
+FC:FA:F7	NETGEAR
+
+# Ubiquiti Networks
+00:00:00	Ubiquiti Networks
+00:27:22	Ubiquiti Networks
+04:8D:34	Ubiquiti Networks
+08:71:90	Ubiquiti Networks
+24:A4:3C	Ubiquiti Networks
+34:FB:2D	Ubiquiti Networks
+44:D9:E7	Ubiquiti Networks
+50:E5:49	Ubiquiti Networks
+54:A6:16	Ubiquiti Networks
+58:93:96	Ubiquiti Networks
+60:A4:3C	Ubiquiti Networks
+68:72:DC	Ubiquiti Networks
+74:AC:B9	Ubiquiti Networks
+78:8A:20	Ubiquiti Networks
+7C:DD:90	Ubiquiti Networks
+80:2A:A8	Ubiquiti Networks
+84:8D:60	Ubiquiti Networks
+84:D6:D0	Ubiquiti Networks
+94:83:C4	Ubiquiti Networks
+A4:5E:60	Ubiquiti Networks
+A8:5E:45	Ubiquiti Networks
+AC:84:C6	Ubiquiti Networks
+B0:65:63	Ubiquiti Networks
+B4:F6:14	Ubiquiti Networks
+BC:EF:48	Ubiquiti Networks
+C4:FB:D1	Ubiquiti Networks
+C8:31:68	Ubiquiti Networks
+C8:43:95	Ubiquiti Networks
+C8:69:CD	Ubiquiti Networks
+C8:EE:08	Ubiquiti Networks
+D4:69:6D	Ubiquiti Networks
+D8:80:89	Ubiquiti Networks
+DC:EF:09	Ubiquiti Networks
+E0:3C:5B	Ubiquiti Networks
+E8:9D:87	Ubiquiti Networks
+EC:65:9B	Ubiquiti Networks
+F0:9F:C2	Ubiquiti Networks
+F4:38:14	Ubiquiti Networks
+F4:92:BF	Ubiquiti Networks
+F4:E8:F3	Ubiquiti Networks
+F8:B7:E2	Ubiquiti Networks
+FC:EC:DA	Ubiquiti Networks
+
+# ASUSTek COMPUTER INC.
+00:01:2F	ASUSTek COMPUTER INC.
+00:02:44	ASUSTek COMPUTER INC.
+00:02:B3	ASUSTek COMPUTER INC.
+00:04:76	ASUSTek COMPUTER INC.
+00:04:A1	ASUSTek COMPUTER INC.
+00:05:5D	ASUSTek COMPUTER INC.
+00:05:B5	ASUSTek COMPUTER INC.
+00:08:54	ASUSTek COMPUTER INC.
+00:08:A2	ASUSTek COMPUTER INC.
+00:09:6D	ASUSTek COMPUTER INC.
+00:09:A9	ASUSTek COMPUTER INC.
+00:09:FC	ASUSTek COMPUTER INC.
+00:0A:8A	ASUSTek COMPUTER INC.
+00:0A:E4	ASUSTek COMPUTER INC.
+00:0B:2D	ASUSTek COMPUTER INC.
+00:0B:6A	ASUSTek COMPUTER INC.
+00:0C:6E	ASUSTek COMPUTER INC.
+00:0C:F1	ASUSTek COMPUTER INC.
+00:0D:87	ASUSTek COMPUTER INC.
+00:0E:A6	ASUSTek COMPUTER INC.
+00:0E:E1	ASUSTek COMPUTER INC.
+00:0F:1F	ASUSTek COMPUTER INC.
+00:0F:CB	ASUSTek COMPUTER INC.
+00:11:09	ASUSTek COMPUTER INC.
+00:11:D8	ASUSTek COMPUTER INC.
+00:13:D4	ASUSTek COMPUTER INC.
+00:13:D4	ASUSTek COMPUTER INC.
+00:15:F2	ASUSTek COMPUTER INC.
+00:15:F2	ASUSTek COMPUTER INC.
+00:16:CE	ASUSTek COMPUTER INC.
+00:17:31	ASUSTek COMPUTER INC.
+00:17:C4	ASUSTek COMPUTER INC.
+00:18:F3	ASUSTek COMPUTER INC.
+00:19:66	ASUSTek COMPUTER INC.
+00:19:D1	ASUSTek COMPUTER INC.
+00:1A:92	ASUSTek COMPUTER INC.
+00:1B:0C	ASUSTek COMPUTER INC.
+00:1B:FC	ASUSTek COMPUTER INC.
+00:1C:F0	ASUSTek COMPUTER INC.
+00:1D:60	ASUSTek COMPUTER INC.
+00:1E:8C	ASUSTek COMPUTER INC.
+00:1F:E2	ASUSTek COMPUTER INC.
+00:21:70	ASUSTek COMPUTER INC.
+00:21:8F	ASUSTek COMPUTER INC.
+00:22:15	ASUSTek COMPUTER INC.
+00:22:64	ASUSTek COMPUTER INC.
+00:23:54	ASUSTek COMPUTER INC.
+00:24:1D	ASUSTek COMPUTER INC.
+00:24:5A	ASUSTek COMPUTER INC.
+00:24:8C	ASUSTek COMPUTER INC.
+00:25:22	ASUSTek COMPUTER INC.
+00:26:18	ASUSTek COMPUTER INC.
+00:26:B9	ASUSTek COMPUTER INC.
+00:27:19	ASUSTek COMPUTER INC.
+04:7C:16	ASUSTek COMPUTER INC.
+08:60:6E	ASUSTek COMPUTER INC.
+08:62:66	ASUSTek COMPUTER INC.
+0C:9D:92	ASUSTek COMPUTER INC.
+10:1F:74	ASUSTek COMPUTER INC.
+10:7B:44	ASUSTek COMPUTER INC.
+10:C6:1F	ASUSTek COMPUTER INC.
+14:DA:E9	ASUSTek COMPUTER INC.
+1C:6F:65	ASUSTek COMPUTER INC.
+1C:6F:65	ASUSTek COMPUTER INC.
+1C:B7:2C	ASUSTek COMPUTER INC.
+24:76:78	ASUSTek COMPUTER INC.
+2C:56:DC	ASUSTek COMPUTER INC.
+38:2C:4A	ASUSTek COMPUTER INC.
+38:2C:4A	ASUSTek COMPUTER INC.
+3C:77:E6	ASUSTek COMPUTER INC.
+40:16:7E	ASUSTek COMPUTER INC.
+40:4A:03	ASUSTek COMPUTER INC.
+44:E8:A5	ASUSTek COMPUTER INC.
+48:5B:39	ASUSTek COMPUTER INC.
+4C:ED:FB	ASUSTek COMPUTER INC.
+50:46:5D	ASUSTek COMPUTER INC.
+50:46:5D	ASUSTek COMPUTER INC.
+54:04:A6	ASUSTek COMPUTER INC.
+58:71:70	ASUSTek COMPUTER INC.
+5C:51:4F	ASUSTek COMPUTER INC.
+60:A4:4C	ASUSTek COMPUTER INC.
+60:D8:19	ASUSTek COMPUTER INC.
+6C:62:6D	ASUSTek COMPUTER INC.
+6C:71:D9	ASUSTek COMPUTER INC.
+70:4D:7B	ASUSTek COMPUTER INC.
+70:5A:0F	ASUSTek COMPUTER INC.
+74:D4:35	ASUSTek COMPUTER INC.
+78:24:AF	ASUSTek COMPUTER INC.
+78:E4:00	ASUSTek COMPUTER INC.
+7C:7A:91	ASUSTek COMPUTER INC.
+80:3F:5D	ASUSTek COMPUTER INC.
+80:89:17	ASUSTek COMPUTER INC.
+8C:00:84	ASUSTek COMPUTER INC.
+8C:10:D4	ASUSTek COMPUTER INC.
+8C:3B:6D	ASUSTek COMPUTER INC.
+94:2C:E8	ASUSTek COMPUTER INC.
+98:5D:48	ASUSTek COMPUTER INC.
+98:FA:9B	ASUSTek COMPUTER INC.
+9C:5C:8D	ASUSTek COMPUTER INC.
+A0:36:F0	ASUSTek COMPUTER INC.
+A0:48:1C	ASUSTek COMPUTER INC.
+A0:B3:CC	ASUSTek COMPUTER INC.
+A4:56:02	ASUSTek COMPUTER INC.
+A4:56:30	ASUSTek COMPUTER INC.
+A8:1B:5A	ASUSTek COMPUTER INC.
+AC:1F:6B	ASUSTek COMPUTER INC.
+AC:9E:17	ASUSTek COMPUTER INC.
+B0:6E:BF	ASUSTek COMPUTER INC.
+B4:62:38	ASUSTek COMPUTER INC.
+B4:82:75	ASUSTek COMPUTER INC.
+B8:AC:6F	ASUSTek COMPUTER INC.
+BC:5F:F4	ASUSTek COMPUTER INC.
+BC:EC:23	ASUSTek COMPUTER INC.
+C8:60:00	ASUSTek COMPUTER INC.
+C8:9C:1D	ASUSTek COMPUTER INC.
+C8:CB:B8	ASUSTek COMPUTER INC.
+CC:6D:A0	ASUSTek COMPUTER INC.
+D0:50:99	ASUSTek COMPUTER INC.
+D0:67:E5	ASUSTek COMPUTER INC.
+D4:3D:7E	ASUSTek COMPUTER INC.
+D4:5C:70	ASUSTek COMPUTER INC.
+D4:83:19	ASUSTek COMPUTER INC.
+D8:50:E6	ASUSTek COMPUTER INC.
+DC:85:DE	ASUSTek COMPUTER INC.
+DC:85:DE	ASUSTek COMPUTER INC.
+E0:3F:49	ASUSTek COMPUTER INC.
+E0:B9:A5	ASUSTek COMPUTER INC.
+E4:8D:8C	ASUSTek COMPUTER INC.
+E8:39:35	ASUSTek COMPUTER INC.
+EC:A8:6B	ASUSTek COMPUTER INC.
+F0:4D:A2	ASUSTek COMPUTER INC.
+F0:79:59	ASUSTek COMPUTER INC.
+F4:6D:04	ASUSTek COMPUTER INC.
+F4:87:CF	ASUSTek COMPUTER INC.
+F8:32:E4	ASUSTek COMPUTER INC.
+FC:AA:14	ASUSTek COMPUTER INC.
+FC:EC:DA	ASUSTek COMPUTER INC.
+
+# Logitech
+00:02:EE	Logitech
+00:03:BA	Logitech
+00:04:F2	Logitech
+00:08:27	Logitech
+00:0D:5E	Logitech
+00:0F:41	Logitech
+00:11:11	Logitech
+00:12:66	Logitech
+00:13:10	Logitech
+00:14:0D	Logitech
+00:16:15	Logitech
+00:1D:26	Logitech
+00:1F:32	Logitech
+00:21:4D	Logitech
+00:23:3E	Logitech
+00:25:41	Logitech
+00:26:B9	Logitech
+00:27:19	Logitech
+04:8F:15	Logitech
+08:ED:B9	Logitech
+09:00:00	Logitech
+0A:00:00	Logitech
+0C:38:A0	Logitech
+10:C6:1F	Logitech
+13:37:13	Logitech
+18:22:7E	Logitech
+1C:8E:8E	Logitech
+20:0C:C8	Logitech
+24:76:78	Logitech
+2C:B6:93	Logitech
+34:02:86	Logitech
+38:2C:4A	Logitech
+3C:46:D8	Logitech
+40:4A:03	Logitech
+44:45:53	Logitech
+48:2B:AE	Logitech
+4C:A9:28	Logitech
+50:3E:AA	Logitech
+54:04:A6	Logitech
+58:94:CF	Logitech
+5C:DD:70	Logitech
+60:D8:19	Logitech
+6C:5E:AB	Logitech
+6C:AD:F8	Logitech
+70:4D:7B	Logitech
+74:1A:AE	Logitech
+74:DA:38	Logitech
+78:54:2E	Logitech
+7C:DD:90	Logitech
+80:EE:73	Logitech
+84:C6:91	Logitech
+88:D7:F7	Logitech
+8C:3D:82	Logitech
+94:83:C4	Logitech
+98:4B:E1	Logitech
+9C:3D:CF	Logitech
+A0:36:F0	Logitech
+A4:2B:8C	Logitech
+A8:5E:45	Logitech
+AC:4B:C3	Logitech
+AC:84:C6	Logitech
+B0:65:63	Logitech
+B0:7F:B9	Logitech
+B4:62:38	Logitech
+B4:75:21	Logitech
+B8:55:10	Logitech
+BC:47:60	Logitech
+BC:52:B7	Logitech
+BC:5E:A4	Logitech
+BC:AE:C5	Logitech
+BC:EF:48	Logitech
+C4:04:15	Logitech
+C4:0B:73	Logitech
+C4:17:FE	Logitech
+C4:3D:65	Logitech
+C4:FB:D1	Logitech
+C8:31:68	Logitech
+C8:3A:6B	Logitech
+C8:43:95	Logitech
+C8:69:CD	Logitech
+C8:93:46	Logitech
+C8:EE:08	Logitech
+C8:FE:30	Logitech
+CC:40:D0	Logitech
+CC:B2:1E	Logitech
+D4:69:6D	Logitech
+D4:6E:0E	Logitech
+D4:6E:DA	Logitech
+D4:83:19	Logitech
+D4:85:64	Logitech
+D8:2D:9B	Logitech
+D8:50:E6	Logitech
+D8:80:89	Logitech
+D8:EB:46	Logitech
+D8:FE:E3	Logitech
+DC:11:81	Logitech
+DC:3B:30	Logitech
+DC:A6:32	Logitech
+DC:A9:04	Logitech
+DC:EF:09	Logitech
+E0:06:E6	Logitech
+E0:3C:5B	Logitech
+E0:3F:49	Logitech
+E0:46:9A	Logitech
+E0:AF:4D	Logitech
+E0:B9:A5	Logitech
+E4:8D:8C	Logitech
+E8:99:5A	Logitech
+E8:9D:87	Logitech
+E8:E7:32	Logitech
+E8:FC:AF	Logitech
+EC:1A:59	Logitech
+EC:21:9F	Logitech
+EC:65:9B	Logitech
+F0:04:08	Logitech
+F0:4D:A2	Logitech
+F0:79:59	Logitech
+F0:7D:68	Logitech
+F0:9F:C2	Logitech
+F4:0E:DB	Logitech
+F4:38:14	Logitech
+F4:44:50	Logitech
+F4:45:ED	Logitech
+F4:6D:04	Logitech
+F4:87:CF	Logitech
+F4:8E:09	Logitech
+F4:92:BF	Logitech
+F4:E8:F3	Logitech
+F8:16:54	Logitech
+F8:1A:67	Logitech
+F8:32:E4	Logitech
+F8:73:94	Logitech
+F8:B7:E2	Logitech
+FC:AA:14	Logitech
+FC:EC:DA	Logitech
+FC:FA:F7	Logitech
+
+# Canon Inc.
+00:05:91	Canon Inc.
+00:08:A1	Canon Inc.
+00:09:6D	Canon Inc.
+00:0A:8A	Canon Inc.
+00:0A:BA	Canon Inc.
+00:0B:2D	Canon Inc.
+00:0C:F3	Canon Inc.
+00:0D:93	Canon Inc.
+00:0E:6E	Canon Inc.
+00:0E:89	Canon Inc.
+00:0F:41	Canon Inc.
+00:10:5A	Canon Inc.
+00:11:32	Canon Inc.
+00:12:47	Canon Inc.
+00:13:A9	Canon Inc.
+00:14:2D	Canon Inc.
+00:15:A4	Canon Inc.
+00:16:8B	Canon Inc.
+00:17:4F	Canon Inc.
+00:18:77	Canon Inc.
+00:19:36	Canon Inc.
+00:1A:3B	Canon Inc.
+00:1B:00	Canon Inc.
+00:1C:1A	Canon Inc.
+00:1D:13	Canon Inc.
+00:1E:0B	Canon Inc.
+00:1F:45	Canon Inc.
+00:20:A0	Canon Inc.
+00:21:31	Canon Inc.
+00:22:17	Canon Inc.
+00:22:81	Canon Inc.
+00:23:18	Canon Inc.
+00:24:5E	Canon Inc.
+00:25:20	Canon Inc.
+00:26:43	Canon Inc.
+00:27:0D	Canon Inc.
+04:77:14	Canon Inc.
+08:00:69	Canon Inc.
+20:68:9D	Canon Inc.
+24:4B:81	Canon Inc.
+2C:F0:5D	Canon Inc.
+34:4B:50	Canon Inc.
+3C:5A:B4	Canon Inc.
+48:44:F7	Canon Inc.
+5C:16:C7	Canon Inc.
+64:55:63	Canon Inc.
+70:B3:D5	Canon Inc.
+74:56:81	Canon Inc.
+7C:B2:7D	Canon Inc.
+84:8E:0F	Canon Inc.
+88:98:21	Canon Inc.
+94:EB:2C	Canon Inc.
+9C:68:5B	Canon Inc.
+AC:87:A3	Canon Inc.
+B4:31:B8	Canon Inc.
+B8:F6:B1	Canon Inc.
+BC:77:37	Canon Inc.
+C4:9F:27	Canon Inc.
+C8:DD:99	Canon Inc.
+D0:49:19	Canon Inc.
+DC:EF:09	Canon Inc.
+E0:AF:4D	Canon Inc.
+E8:6C:DA	Canon Inc.
+F4:7F:35	Canon Inc.
+F8:8F:CA	Canon Inc.
+
+# HP Inc.
+00:00:0C	HP Inc.
+00:01:02	HP Inc.
+00:01:03	HP Inc.
+00:02:A2	HP Inc.
+00:04:76	HP Inc.
+00:05:9B	HP Inc.
+00:06:29	HP Inc.
+00:08:A1	HP Inc.
+00:08:A2	HP Inc.
+00:09:2D	HP Inc.
+00:09:6D	HP Inc.
+00:0A:8A	HP Inc.
+00:0A:BA	HP Inc.
+00:0B:2D	HP Inc.
+00:0B:CD	HP Inc.
+00:0C:F3	HP Inc.
+00:0D:56	HP Inc.
+00:0D:93	HP Inc.
+00:0E:0C	HP Inc.
+00:0E:6E	HP Inc.
+00:0E:89	HP Inc.
+00:0F:20	HP Inc.
+00:0F:41	HP Inc.
+00:10:5A	HP Inc.
+00:10:E0	HP Inc.
+00:11:11	HP Inc.
+00:11:32	HP Inc.
+00:11:85	HP Inc.
+00:12:3F	HP Inc.
+00:12:47	HP Inc.
+00:12:7F	HP Inc.
+00:13:20	HP Inc.
+00:13:46	HP Inc.
+00:13:A9	HP Inc.
+00:13:EF	HP Inc.
+00:14:22	HP Inc.
+00:14:2D	HP Inc.
+00:14:38	HP Inc.
+00:14:6C	HP Inc.
+00:15:00	HP Inc.
+00:15:58	HP Inc.
+00:15:A4	HP Inc.
+00:15:C3	HP Inc.
+00:15:F2	HP Inc.
+00:16:15	HP Inc.
+00:16:32	HP Inc.
+00:16:6B	HP Inc.
+00:16:76	HP Inc.
+00:16:8B	HP Inc.
+00:17:4C	HP Inc.
+00:17:4F	HP Inc.
+00:17:C4	HP Inc.
+00:17:C9	HP Inc.
+00:18:36	HP Inc.
+00:18:4D	HP Inc.
+00:18:77	HP Inc.
+00:18:82	HP Inc.
+00:18:87	HP Inc.
+00:18:AF	HP Inc.
+00:18:F3	HP Inc.
+00:18:F7	HP Inc.
+00:19:21	HP Inc.
+00:19:36	HP Inc.
+00:19:5B	HP Inc.
+00:19:66	HP Inc.
+00:19:B2	HP Inc.
+00:19:B9	HP Inc.
+00:19:CB	HP Inc.
+00:19:D1	HP Inc.
+00:19:D2	HP Inc.
+00:1A:2B	HP Inc.
+00:1A:38	HP Inc.
+00:1A:3B	HP Inc.
+00:1A:73	HP Inc.
+00:1A:8A	HP Inc.
+00:1A:92	HP Inc.
+00:1B:00	HP Inc.
+00:1B:0C	HP Inc.
+00:1B:11	HP Inc.
+00:1B:2F	HP Inc.
+00:1B:63	HP Inc.
+00:1B:9E	HP Inc.
+00:1B:FC	HP Inc.
+00:1C:14	HP Inc.
+00:1C:1A	HP Inc.
+00:1C:26	HP Inc.
+00:1C:40	HP Inc.
+00:1C:B3	HP Inc.
+00:1C:B7	HP Inc.
+00:1C:F0	HP Inc.
+00:1D:09	HP Inc.
+00:1D:0F	HP Inc.
+00:1D:11	HP Inc.
+00:1D:13	HP Inc.
+00:1D:25	HP Inc.
+00:1D:26	HP Inc.
+00:1D:60	HP Inc.
+00:1D:C0	HP Inc.
+00:1E:06	HP Inc.
+00:1E:0B	HP Inc.
+00:1E:10	HP Inc.
+00:1E:2A	HP Inc.
+00:1E:2D	HP Inc.
+00:1E:3F	HP Inc.
+00:1E:4F	HP Inc.
+00:1E:58	HP Inc.
+00:1E:7D	HP Inc.
+00:1E:8C	HP Inc.
+00:1E:C2	HP Inc.
+00:1E:C6	HP Inc.
+00:1E:C9	HP Inc.
+00:1F:32	HP Inc.
+00:1F:33	HP Inc.
+00:1F:3F	HP Inc.
+00:1F:45	HP Inc.
+00:1F:4B	HP Inc.
+00:1F:7E	HP Inc.
+00:1F:E2	HP Inc.
+00:20:33	HP Inc.
+00:20:AF	HP Inc.
+00:21:00	HP Inc.
+00:21:27	HP Inc.
+00:21:31	HP Inc.
+00:21:4C	HP Inc.
+00:21:4D	HP Inc.
+00:21:5A	HP Inc.
+00:21:5D	HP Inc.
+00:21:70	HP Inc.
+00:21:86	HP Inc.
+00:21:8F	HP Inc.
+00:21:91	HP Inc.
+00:21:9B	HP Inc.
+00:21:A1	HP Inc.
+00:22:15	HP Inc.
+00:22:17	HP Inc.
+00:22:19	HP Inc.
+00:22:3F	HP Inc.
+00:22:43	HP Inc.
+00:22:48	HP Inc.
+00:22:64	HP Inc.
+00:22:68	HP Inc.
+00:22:69	HP Inc.
+00:22:81	HP Inc.
+00:22:FB	HP Inc.
+00:23:12	HP Inc.
+00:23:18	HP Inc.
+00:23:24	HP Inc.
+00:23:32	HP Inc.
+00:23:39	HP Inc.
+00:23:3E	HP Inc.
+00:23:54	HP Inc.
+00:23:5A	HP Inc.
+00:23:6C	HP Inc.
+00:23:7C	HP Inc.
+00:23:AE	HP Inc.
+00:23:CD	HP Inc.
+00:23:DF	HP Inc.
+00:24:14	HP Inc.
+00:24:1D	HP Inc.
+00:24:21	HP Inc.
+00:24:4B	HP Inc.
+00:24:54	HP Inc.
+00:24:5A	HP Inc.
+00:24:5E	HP Inc.
+00:24:7E	HP Inc.
+00:24:8C	HP Inc.
+00:24:DC	HP Inc.
+00:24:E8	HP Inc.
+00:25:00	HP Inc.
+00:25:20	HP Inc.
+00:25:22	HP Inc.
+00:25:41	HP Inc.
+00:25:5C	HP Inc.
+00:25:64	HP Inc.
+00:25:77	HP Inc.
+00:25:86	HP Inc.
+00:25:9C	HP Inc.
+00:25:9E	HP Inc.
+00:26:08	HP Inc.
+00:26:18	HP Inc.
+00:26:2D	HP Inc.
+00:26:37	HP Inc.
+00:26:43	HP Inc.
+00:26:4A	HP Inc.
+00:26:51	HP Inc.
+00:26:5A	HP Inc.
+00:26:5B	HP Inc.
+00:26:B0	HP Inc.
+00:26:B1	HP Inc.
+00:26:BB	HP Inc.
+00:26:B9	HP Inc.
+00:26:F2	HP Inc.
+00:27:0D	HP Inc.
+00:27:0E	HP Inc.
+00:27:13	HP Inc.
+00:27:19	HP Inc.
+00:27:1E	HP Inc.
+00:27:1F	HP Inc.
+00:27:20	HP Inc.
+00:27:22	HP Inc.
+04:77:14	HP Inc.
+04:8D:34	HP Inc.
+08:00:69	HP Inc.
+08:10:74	HP Inc.
+08:36:C9	HP Inc.
+08:71:90	HP Inc.
+08:9E:01	HP Inc.
+08:ED:B9	HP Inc.
+09:00:00	HP Inc.
+0A:00:00	HP Inc.
+0C:38:A0	HP Inc.
+0C:9D:92	HP Inc.
+10:0D:32	HP Inc.
+10:1F:74	HP Inc.
+10:7B:44	HP Inc.
+10:C3:7B	HP Inc.
+10:C6:1F	HP Inc.
+13:37:13	HP Inc.
+14:8F:C6	HP Inc.
+14:DA:E9	HP Inc.
+14:D6:4D	HP Inc.
+18:22:7E	HP Inc.
+18:31:BF	HP Inc.
+1C:6F:65	HP Inc.
+1C:8E:8E	HP Inc.
+1C:B7:2C	HP Inc.
+20:0C:C8	HP Inc.
+20:4E:7F	HP Inc.
+20:68:9D	HP Inc.
+24:0A:64	HP Inc.
+24:4B:81	HP Inc.
+24:76:78	HP Inc.
+24:A4:3C	HP Inc.
+28:10:7B	HP Inc.
+2C:10:7B	HP Inc.
+2C:30:19	HP Inc.
+2C:33:11	HP Inc.
+2C:54:CF	HP Inc.
+2C:56:DC	HP Inc.
+2C:B6:93	HP Inc.
+34:02:86	HP Inc.
+34:17:EB	HP Inc.
+34:4B:50	HP Inc.
+34:FB:2D	HP Inc.
+38:07:4D	HP Inc.
+38:2C:4A	HP Inc.
+38:3A:21	HP Inc.
+38:94:ED	HP Inc.
+3C:46:D8	HP Inc.
+3C:5A:B4	HP Inc.
+3C:75:4A	HP Inc.
+3C:77:E6	HP Inc.
+40:16:7E	HP Inc.
+40:4A:03	HP Inc.
+40:4D:8A	HP Inc.
+40:9F:C7	HP Inc.
+44:45:53	HP Inc.
+44:8E:12	HP Inc.
+44:96:2B	HP Inc.
+44:A7:CF	HP Inc.
+44:D9:E7	HP Inc.
+48:2B:AE	HP Inc.
+48:44:F7	HP Inc.
+48:5B:39	HP Inc.
+4C:1F:CC	HP Inc.
+4C:60:DE	HP Inc.
+4C:A9:28	HP Inc.
+4C:ED:FB	HP Inc.
+50:1A:C5	HP Inc.
+50:3E:AA	HP Inc.
+50:46:5D	HP Inc.
+50:7B:9D	HP Inc.
+50:C7:BF	HP Inc.
+50:E5:49	HP Inc.
+54:04:A6	HP Inc.
+54:9A:11	HP Inc.
+54:A6:16	HP Inc.
+54:BF:64	HP Inc.
+54:EE:75	HP Inc.
+54:FA:96	HP Inc.
+58:71:70	HP Inc.
+58:93:96	HP Inc.
+58:94:CF	HP Inc.
+5C:16:C7	HP Inc.
+5C:51:4F	HP Inc.
+5C:DD:70	HP Inc.
+60:A4:3C	HP Inc.
+60:A4:4C	HP Inc.
+60:DE:44	HP Inc.
+62:55:63	HP Inc.
+64:31:50	HP Inc.
+64:55:63	HP Inc.
+64:B4:73	HP Inc.
+64:CC:2E	HP Inc.
+64:EB:8C	HP Inc.
+68:72:DC	HP Inc.
+6C:5E:AB	HP Inc.
+6C:71:D9	HP Inc.
+6C:AD:F8	HP Inc.
+6C:B0:CE	HP Inc.
+70:4D:7B	HP Inc.
+70:5A:0F	HP Inc.
+70:7B:E8	HP Inc.
+74:1A:AE	HP Inc.
+74:44:01	HP Inc.
+74:56:81	HP Inc.
+74:7A:38	HP Inc.
+74:81:BD	HP Inc.

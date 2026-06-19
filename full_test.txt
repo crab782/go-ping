@@ -1,0 +1,5 @@
+# check-go-env/service
+FAIL	check-go-env/service [setup failed]
+.go-path\pkg\mod\github.com\stretchr\testify@v1.11.1\assert\assertions.go:20:2: missing go.sum entry for module providing package github.com/davecgh/go-spew/spew (imported by github.com/stretchr/testify/assert); to add:
+	go get github.com/stretchr/testify/assert@v1.11.1
+FAIL
